@@ -1,0 +1,1 @@
+http://www.wikihow.com/Clear-Your-Browser%27s-Cache
