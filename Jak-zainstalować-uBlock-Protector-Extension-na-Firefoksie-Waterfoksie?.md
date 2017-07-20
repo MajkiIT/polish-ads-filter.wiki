@@ -1,4 +1,4 @@
-Tutorial możliwy dzięki @hawkeye116477
+Tutorial dzięki @hawkeye116477
 ===========================================================================================
 1. Zainstaluj Chrome Store Foxified z https://addons.mozilla.org/pl/firefox/addon/chrome-store-foxified/ i uruchom ponownie Firefoxa.
 2. Wejdź w about:config, znajdź xpinstall.signatures.required i ustaw na false.
