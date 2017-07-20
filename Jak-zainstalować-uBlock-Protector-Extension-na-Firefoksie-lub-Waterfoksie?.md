@@ -1,10 +1,10 @@
 Tutorial dzięki @hawkeye116477
 ===========================================================================================
-1. Zainstaluj Chrome Store Foxified z https://addons.mozilla.org/pl/firefox/addon/chrome-store-foxified/ i uruchom ponownie Firefoxa.
+1. Zainstaluj Chrome Store Foxified z https://addons.mozilla.org/pl/firefox/addon/chrome-store-foxified/ i uruchom ponownie Firefoksa/Waterfoksa.
 2. Wejdź w about:config, znajdź xpinstall.signatures.required i ustaw na false.
 3. Wejdź na https://chrome.google.com/webstore/detail/ublock-protector-extensio/ggolfgbegefeeoocgjbmkembbncoadlb i kliknij add to Firefox, a następnie save unsigned addon to file.
 4. Przeciągnij zapisany plik xpi na pasek adresu i zgódź się na instalację.
-5. Uruchom ponownie Firefoksa i ciesz się z działającego uBlock Protector Extension. Tylko pamiętaj, że twórca rozszerzenia nie udziela wsparcia dla Firefoksa.
+5. Uruchom ponownie Firefoksa/Waterfoksa i ciesz się z działającego uBlock Protector Extension. Tylko pamiętaj, że twórca rozszerzenia nie udziela wsparcia dla tych przeglądarek internetowych.
 
 Działa to poprawnie, dzięki niemu filmik odpala się na https://wiadomosci.wp.pl/tvp-info-przekracza-kolejne-granice-zobaczcie-jak-nazwali-kontrmanifestantow-6142973419370113a, bez niego w ogóle nie rusza. Ta strona --> https://blockadblock.com/ , również działa prawidłowo, nie wykrywa uBlocka. Tutaj też nie wykrywa uBlocka --> https://zrabatowani.pl/.
 
