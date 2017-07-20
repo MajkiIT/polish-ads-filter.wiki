@@ -1,7 +1,5 @@
-tutorial possible thanks to @hawkeye116477
+Tutorial możliwy dzięki @hawkeye116477
 ===========================================================================================
-@MajkiIT A może tutorial jak zainstalować uBlock Protector Extension na Firefoksie?
-
 1. Zainstaluj Chrome Store Foxified z https://addons.mozilla.org/pl/firefox/addon/chrome-store-foxified/ i uruchom ponownie Firefoxa.
 2. Wejdź w about:config, znajdź xpinstall.signatures.required i ustaw na false.
 3. Wejdź na https://chrome.google.com/webstore/detail/ublock-protector-extensio/ggolfgbegefeeoocgjbmkembbncoadlb i kliknij add to Firefox, a następnie save unsigned addon to file.
