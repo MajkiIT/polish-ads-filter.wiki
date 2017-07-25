@@ -3,3 +3,4 @@ Witaj na wiki polskich filtrów reklam!
 * [Automatyczne dodawanie filtrów](https://www.certyficate.it/adblock/)
 * [18 sposobów na wyczyszczenie pamięci podręcznej (cache) Twojej przeglądarki internetowej (ang.)](http://www.wikihow.com/Clear-Your-Browser%27s-Cache)
 * [Jak zainstalować uBlock Protector Extension na Firefoksie lub Waterfoksie?](https://github.com/MajkiIT/polish-ads-filter/wiki/Jak-zainstalowa%C4%87-uBlock-Protector-Extension-na-Firefoksie-lub-Waterfoksie%3F)
+* [Jak zablokować i usunąć reklamy w Skype 7 na Windowsie?](http://szymkiewicz.pl/rozmaitosci/jak-zablokowac-i-usunac-reklamy-w-skypeie/)
