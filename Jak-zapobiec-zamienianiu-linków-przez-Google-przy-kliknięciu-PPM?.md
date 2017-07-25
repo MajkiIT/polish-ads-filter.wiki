@@ -6,9 +6,4 @@ Chrome/Chromium/Vivaldi: https://chrome.google.com/webstore/detail/google-search
 
 (Chr)Opera: https://addons.opera.com/pl/extensions/details/google-search-link-fix/?display=en
 
-![Przed](https://addons.cdn.mozilla.net/user-media/previews/full/65/65241.png?modified=1406075587)
-Przed                              
-
-
-![Po](https://addons.cdn.mozilla.net/user-media/previews/full/65/65243.png?modified=1406075587)
-Po
+![Przed/po](http://i.imgur.com/wL13ARK.jpg)
