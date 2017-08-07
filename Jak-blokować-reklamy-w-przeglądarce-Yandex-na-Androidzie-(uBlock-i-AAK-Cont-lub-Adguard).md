@@ -1,4 +1,5 @@
-**A) Najlepszy sposób — Yandex z uBlock Origin i AAK Cont** (wersja video - https://www.youtube.com/watch?v=DgSkfzSb5BI)
+**A) Najlepszy sposób — Yandex z uBlock Origin i AAK Cont** 
+(wersja video - https://www.youtube.com/watch?v=DgSkfzSb5BI)
 
 Yandex Browser pozwala na instalację rozszerzeń z Chrome i (Chr)Opery. Jednakże po tapnięciu zainstaluj, w przypadku blokerów/adblokerów, podaje, że ich nie supportuje. Jednakże można to obejść, ale wymagana jest wersja Alpha lub Beta Yandexa, gdyż obecnie tylko na nich rozszerzenia takie jak uBlock Origin, działają prawidłowo.
 Aby zainstalować uBlock Origin dla Yandexa, powinieneś wykonać parę kroków:
