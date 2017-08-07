@@ -5,4 +5,4 @@ Witaj na wiki polskich filtrów reklam!
 * [Jak zainstalować uBlock Protector Extension na Firefoksie lub Waterfoksie?](https://github.com/MajkiIT/polish-ads-filter/wiki/Jak-zainstalowa%C4%87-uBlock-Protector-Extension-na-Firefoksie-lub-Waterfoksie%3F)
 * [Jak zablokować i usunąć reklamy w Skype 7 na Windowsie?](http://szymkiewicz.pl/rozmaitosci/jak-zablokowac-i-usunac-reklamy-w-skypeie/)
 * [Jak zapobiec zamienianiu linków przez Google przy kliknięciu PPM?](https://github.com/MajkiIT/polish-ads-filter/wiki/Jak-zapobiec-zamienianiu-link%C3%B3w-przez-Google-przy-klikni%C4%99ciu-PPM%3F)
-* [Jak blokować reklamy w przeglądarce Yandex na Androidzie (uBlock+AAK Cont lub Adguard)](https://github.com/MajkiIT/polish-ads-filter/wiki/Jak-blokowa%C4%87-reklamy-w-przegl%C4%85darce-Yandex-na-Androidzie-(uBlock-AAK-Cont-lub-Adguard))
+* [Jak blokować reklamy w przeglądarce Yandex na Androidzie (uBlock i AAK Cont lub Adguard)](https://github.com/MajkiIT/polish-ads-filter/wiki/Jak-blokowa%C4%87-reklamy-w-przegl%C4%85darce-Yandex-na-Androidzie-(uBlock-i-AAK-Cont-lub-Adguard))
