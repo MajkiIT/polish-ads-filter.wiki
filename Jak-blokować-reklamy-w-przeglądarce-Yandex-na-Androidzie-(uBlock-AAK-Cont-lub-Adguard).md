@@ -1,0 +1,37 @@
+**A) Najlepszy sposób — Yandex z uBlock Origin i AAK Cont** (wersja video - https://www.youtube.com/watch?v=DgSkfzSb5BI)
+
+Yandex Browser pozwala na instalację rozszerzeń z Chrome i (Chr)Opery. Jednakże po tapnięciu zainstaluj, w przypadku blokerów/adblokerów, podaje, że ich nie supportuje. Jednakże można to obejść, ale wymagana jest wersja Alpha lub Beta Yandexa, gdyż obecnie tylko na nich rozszerzenia takie jak uBlock Origin, działają prawidłowo.
+Aby zainstalować uBlock Origin dla Yandexa, powinieneś wykonać parę kroków:
+1. Po zainstalowaniu Yandex Browser możesz wejść w jego ustawienia (settings) i odznaczyć show Yandex Zen (Zen pokazuje newsy z różnych stron, wg. zainteresowań, historii, lokalizacji i innych czynników) i show ads above Tableau (to są oczywiście reklamy), następnie wejdź w notifications i odznacz show Tableau in the notifications bar (Tableau to widgety najczęściej odwiedzanych stron, w tym przypadku wyświetlane na pasku). Potem wróć do głównych ustawień i ustaw Shocking ad blocker na Disabled.
+2. Potrzebny będzie eksplorator/menedżer plików. Jeśli nie masz żadnego, to polecam MiXplorer, którego pobierzesz z <a href="https://forum.xda-developers.com/showthread.php?t=1523691">xda-developers</a> lub aplikacji XDA Labs. A spolszczenie do MiXplorer pobierzesz <a href="http://www.mixplorer.com/language">stąd</a>.
+3. Pobierz uBlock0.chromium.zip z https://github.com/gorhill/uBlock/releases.
+4. Po pobraniu włącz MiXplorer, wejdź do katalogu, w którym plik się pobrał, prawdopodobnie jest to pamięć wewnętrzna/Download, odnajdź pobranego zipa, dotknij i przytrzymaj go, dotknij 3 kropki i wybierz — wypakuj.
+5. Utwórz nowy katalog w dowolnym katalogu (dotknij + i katalog), wpisz jakąś nazwę, np. Rozszerzenia.
+6. Wejdź do poprzednio utworzonego katalogu Rozszerzenia i dotknij na  górze na ikonę listy i na wypakuj i wybierz, że chcesz wypakować do bieżącego katalogu i dotknij ok.
+7. Wróć do Yandexa, wpisz do paska adresu - `chrome://extensions` i potwierdź Enterem.
+8. Zaznacz Developer mode, dotknij Load unpacked extension, wybierz MiXplorer i wejdź do katalogu, w którym masz rozpakowane rozszerzenie (Pamięć wewnętrzna/Rozszerzenia/uBlock0.chromium) i wybierz manifest.json.
+9. Dotknij options przy uBlocku lub 3 kropki, a potem Extensions i wybierz uBlock Origin oraz dotknij zębatki, by wejść w ustawienia uBlocka.
+10. Wybierz filtry, jakie chcesz. A jeśli 2 polskie ci nie wystarczają, to wejdź na certyficate.it/adblock i subskrybuj dodatkowe.
+11. Po włączeniu filtrów sprawdź, czy uBlock Origin działa. Wejdź np. na wp.pl, jeśli tam nie ma reklam, to znaczy, że uBlock Origin działa. A jeśli są, to być może zrobiłeś coś nie tak, jak trzeba.
+12. Gotowe!
+
+Po poprawnym zainstalowaniu uBlocka nie będzie on automatycznie się aktualizował. Za każdym razem, jak pojawi się aktualizacja, należy to zrobić ręcznie zgodnie z instrukcją:
+1. Usuń stary uBlock0.chromium.zip.
+2. Pobierz nowy uBlock0.chromium.zip z https://github.com/gorhill/uBlock/releases.
+3. Wypakuj nowy uBlock w te samo miejsce co stary — z nadpisaniem plików.
+4. Włącz Yandex, następnie wpisz do paska adresu `chrome://extensions, potwierdź Enterem i dotknij Reload pod uBlock Origin.
+5. Gotowe!
+
+Do tego zestawu warto jeszcze doinstalować Anti-Adblock Killer Continued, który zajmie się skryptami typu „wyłącz Adblocka, bo inaczej nie pozwolimy ci wejść na stronę". Aby to zrobić:
+1. Do AAK Cont potrzebny będzie ci Violentmonkey (otwartoźródłowy) lub Tampermonkey (zamkniętoźródłowy), więc po uruchomieniu Yandexa wejdź na https://chrome.google.com/webstore, następnie wpisz to, co wolisz mieć i dotknij — dodaj do Chrome, a następnie — add extension.
+2. Zainstaluj skrypt AAK Cont z https://xuhaiyang1234.gitlab.io/AAK-Cont/dist/aak-cont-script-ubo.user.js.
+3. Subskrybuj filtr AAK Cont z https://xuhaiyang1234.gitlab.io/AAK-Cont/index.html#filterlist.
+4. Włącz filtr Adblock Warning Removal List w uBlocku.
+5. Sprawdź, czy działa. Wejdź na http://antiblock.org/?p=v3&demo. Jeśli wyświetli się komunikat „Please disable your ad blocker!", to znaczy, że być może zrobiłeś coś nie tak, jak trzeba, a jeśli nie, to gotowe!
+
+**B) Yandex + Adguard Content Blocker (ACB nie obsługuje wszystkich reguł)**
+1. Po zainstalowaniu Yandex Browser możesz wejść w jego ustawienia (settings) i odznaczyć show Yandex Zen (Zen pokazuje newsy z różnych stron, wg zainteresowań, historii, lokalizacji i innych czynników) i show ads above Tableau (to są oczywiście reklamy), następnie wejdź w notifications i odznacz show Tableau in the notifications bar (Tableau to widgety najczęściej odwiedzanych stron, w tym przypadku wyświetlane na pasku). Potem wróć do głównych ustawień i ustaw Shocking ad blocker na Disabled.
+2. Zainstaluj Adguard Content Blocker z Google Play.
+3. Wróć do Yandex, wejdź w jego ustawienia (settings), następnie tapnij na Content blocker extensions i wybierz Adguard Content Blocker.
+4. Uruchom Adguard Content Blocker, następnie wejdź w filters i wybierz filtry, jakie chcesz. Jeśli nie ma tam filtrów, których szukasz, to tapnij 3 kreski, następnie user filter i import, a potem wpisz URL do filtru.
+5. Sprawdź, czy działa, jeśli tak, to gotowe! A jeśli nie, to być może zrobiłeś coś nie tak, jak trzeba.
