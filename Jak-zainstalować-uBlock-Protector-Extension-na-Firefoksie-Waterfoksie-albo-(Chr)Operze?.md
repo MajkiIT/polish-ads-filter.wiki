@@ -1,5 +1,4 @@
-Tutorial dzięki @hawkeye116477
-===========================================================================================
+**I. FIREFOX/WATERFOX**
 1. Zainstaluj Chrome Store Foxified z https://addons.mozilla.org/pl/firefox/addon/chrome-store-foxified/ i uruchom ponownie Firefoksa/Waterfoksa.
 2. Wejdź w about:config, znajdź xpinstall.signatures.required i ustaw na false.
 3. Wejdź na https://chrome.google.com/webstore/detail/ublock-protector-extensio/ggolfgbegefeeoocgjbmkembbncoadlb i kliknij add to Firefox, a następnie save unsigned addon to file.
@@ -15,3 +14,10 @@ Zaleta tego jest taka, że jak jakaś strona nie działała z AAK Cont, a dali a
 > - Firefox will inject content script to all opened tabs when the extension starts, this can cause it to malfunction, and could, in some case, allow unwanted code execution.
 > - `a.inject` and `a.injectWithRuntime`, as well as every function that depends on them, will trip on Firefox CSP. The standard says extensions are excluded from CSP, so this is a bug in Firefox, but they seems to be not fixing it. 
 > - Firefox does not allow redirecting to data URL for XMLHttpRequest, which breaks some of author's solutions.
+
+**II. (CHR)OPERA**
+1. Zainstaluj Extension Source Viewer z https://addons.opera.com/pl/extensions/details/extension-source-viewer/?display=en.
+2. Wejdź na https://chrome.google.com/webstore/detail/ublock-protector-extensio/ggolfgbegefeeoocgjbmkembbncoadlb i kliknij na pasku adresu na ikonkę CRX, a następnie kliknij na install.
+3. Wejdź na opera://extensions, włącz uBlock Protector Extension i ciesz się z działającego Protectora!
+
+**UWAGA!!!!** Nie gwarantuję, że uBlock Protector Extension będzie w pełni działał na (Chr)Operze, gdyż nie obsługuje ona pewnych API, które Chrome obsługuje, więc może się zdarzyć, że coś nie będzie działał i niestety ze strony autora rozszerzenia nie ma wsparcia dla użytkowników (Chr)Opery.
