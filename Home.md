@@ -2,7 +2,7 @@ Witaj na wiki polskich filtrów reklam!
 * [Ręczne dodawanie filtrów w ABP](https://github.com/MajkiIT/polish-ads-filter/wiki/R%C4%99czne-dodawanie-filtr%C3%B3w-w-ABP)
 * [Automatyczne dodawanie filtrów](https://www.certyficate.it/adblock/)
 * [18 sposobów na wyczyszczenie pamięci podręcznej (cache) Twojej przeglądarki internetowej (ang.)](http://www.wikihow.com/Clear-Your-Browser%27s-Cache)
-* [Jak zainstalować uBlock Protector Extension na Firefoksie lub Waterfoksie?](https://github.com/MajkiIT/polish-ads-filter/wiki/Jak-zainstalowa%C4%87-uBlock-Protector-Extension-na-Firefoksie-lub-Waterfoksie%3F)
+* [Jak zainstalować uBlock Protector Extension na Firefoksie lub Waterfoksie albo (Chr)Operze?](https://github.com/MajkiIT/polish-ads-filter/wiki/Jak-zainstalowa%C4%87-uBlock-Protector-Extension-na-Firefoksie-lub-Waterfoksie-albo-(Chr)Operze%3F)
 * [Jak zablokować i usunąć reklamy w Skype 7 na Windowsie?](http://szymkiewicz.pl/rozmaitosci/jak-zablokowac-i-usunac-reklamy-w-skypeie/)
 * [Jak zapobiec zamienianiu linków przez Google przy kliknięciu PPM?](https://github.com/MajkiIT/polish-ads-filter/wiki/Jak-zapobiec-zamienianiu-link%C3%B3w-przez-Google-przy-klikni%C4%99ciu-PPM%3F)
 * [Jak blokować reklamy w przeglądarce Yandex na Androidzie (uBlock i AAK Cont lub Adguard)?](https://github.com/MajkiIT/polish-ads-filter/wiki/Jak-blokowa%C4%87-reklamy-w-przegl%C4%85darce-Yandex-na-Androidzie-(uBlock-i-AAK-Cont-lub-Adguard)%3F)
