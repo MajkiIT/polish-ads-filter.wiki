@@ -18,6 +18,6 @@ Zaleta tego jest taka, że jak jakaś strona nie działała z AAK Cont, a dali a
 **II. (CHR)OPERA**
 1. Zainstaluj Extension Source Viewer z https://addons.opera.com/pl/extensions/details/extension-source-viewer/?display=en.
 2. Wejdź na https://chrome.google.com/webstore/detail/ublock-protector-extensio/ggolfgbegefeeoocgjbmkembbncoadlb i kliknij na pasku adresu na ikonkę CRX, a następnie kliknij na install.
-3. Wejdź na `opera://extensions`, a następnie włącz uBlock Protector Extension i ciesz się z działającego Protectora!
+3. Wejdź na `opera://extensions`, a następnie kliknij zainstaluj przy uBlock Protector Extension, potwierdź jeszcze raz naciskając zainstaluj i ciesz się z działającego Protectora!
 
 **UWAGA!!!!** Nie gwarantuję, że uBlock Protector Extension będzie w pełni działał na Operze, gdyż nie obsługuje ona pewnych API, które Chrome obsługuje, więc może się zdarzyć, że coś nie będzie działać i niestety ze strony autora rozszerzenia nie ma wsparcia dla użytkowników Opery.
