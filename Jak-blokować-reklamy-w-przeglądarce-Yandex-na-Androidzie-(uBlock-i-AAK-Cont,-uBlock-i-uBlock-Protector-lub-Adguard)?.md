@@ -32,7 +32,7 @@ Do tego zestawu warto jeszcze doinstalować Anti-Adblock Killer Continued, któr
 
 **B) Yandex z uBlock Origin i uBlock Protector** (wersja video - https://www.youtube.com/watch?v=XulYmxjJszY)
 
-Zamiast AAK Cont można zainstalować uBlock Protector, który lepiej sobie radzi z większością stron, na których są antyadblocki. Jednakże wadą tego rozwiązania jest to, iż uBlock Protector Extension często ma aktualizacje i niestety te aktualizacje trzeba robić ręcznie za każdym razem powtarzając parę kroków. A więc zaczynamy:
+Zamiast AAK Cont można zainstalować uBlock Protector, który lepiej sobie radzi z większością stron, na których są antyadblocki. Jednakże wadą tego rozwiązania jest to, iż uBlock Protector Extension często ma aktualizacje i niestety te aktualizacje trzeba robić ręcznie, za każdym razem powtarzając parę kroków. A więc zaczynamy:
 1. Pobierz i zainstaluj Extension source viewer z https://chrome.google.com/webstore/detail/chrome-extension-source-v/jifpbeccnghkjeaalbbjmodiffmgedin (dotknij — dodaj do Chrome, a następnie — add extension).
 2. Subskrybuj filtr uBlock Protector List z https://jspenguin2017.github.io/uBlockProtector/
 3. Włącz filtr Adblock Warning Removal List w uBlocku.
