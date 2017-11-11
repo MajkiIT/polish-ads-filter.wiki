@@ -6,9 +6,9 @@ Aby zainstalować uBlock Origin dla Yandexa, powinieneś wykonać parę kroków:
 1. Po zainstalowaniu Yandex Browser możesz wejść w jego ustawienia (settings) i odznaczyć show Yandex Zen (Zen pokazuje newsy z różnych stron, wg. zainteresowań, historii, lokalizacji i innych czynników) i show ads above Tableau (to są oczywiście reklamy), następnie wejdź w notifications i odznacz show Tableau in the notifications bar (Tableau to widgety najczęściej odwiedzanych stron, w tym przypadku wyświetlane na pasku). Potem wróć do głównych ustawień i ustaw Shocking ad blocker na Disabled.
 2. Potrzebny będzie eksplorator/menedżer plików. Jeśli nie masz żadnego, to polecam MiXplorer, którego pobierzesz z <a href="https://forum.xda-developers.com/showthread.php?t=1523691">xda-developers</a> lub aplikacji XDA Labs. A spolszczenie do MiXplorer pobierzesz <a href="http://www.mixplorer.com/language">stąd</a>.
 3. Pobierz uBlock0.chromium.zip z https://github.com/gorhill/uBlock/releases.
-4. Po pobraniu włącz MiXplorer, wejdź do katalogu, w którym plik się pobrał, prawdopodobnie jest to pamięć wewnętrzna/Download, odnajdź pobranego zipa, dotknij i przytrzymaj go, dotknij 3 kropki i wybierz — wypakuj.
+4. Po pobraniu włącz MiXplorer, wejdź do katalogu, w którym plik się pobrał, prawdopodobnie jest to Pamięć wewnętrzna/Download, odnajdź pobranego zipa, dotknij i przytrzymaj go, dotknij 3 kropki i wybierz — wypakuj.
 5. Utwórz nowy katalog w dowolnym katalogu (dotknij + i katalog), wpisz jakąś nazwę, np. Rozszerzenia.
-6. Wejdź do poprzednio utworzonego katalogu Rozszerzenia i dotknij na  górze na ikonę listy i na wypakuj i wybierz, że chcesz wypakować do bieżącego katalogu i dotknij ok.
+6. Wejdź do poprzednio utworzonego katalogu Rozszerzenia i dotknij na górze na ikonę listy i na wypakuj i wybierz, że chcesz wypakować do bieżącego katalogu i dotknij ok.
 7. Wróć do Yandexa, wpisz do paska adresu - `chrome://extensions` i potwierdź Enterem.
 8. Zaznacz Developer mode, dotknij Load unpacked extension, wybierz MiXplorer i wejdź do katalogu, w którym masz rozpakowane rozszerzenie (Pamięć wewnętrzna/Rozszerzenia/uBlock0.chromium) i wybierz manifest.json.
 9. Dotknij options przy uBlocku lub 3 kropki, a potem Extensions i wybierz uBlock Origin oraz dotknij zębatki, by wejść w ustawienia uBlocka.
@@ -30,7 +30,23 @@ Do tego zestawu warto jeszcze doinstalować Anti-Adblock Killer Continued, któr
 4. Włącz filtr Adblock Warning Removal List w uBlocku.
 5. Sprawdź, czy działa. Wejdź na http://antiblock.org/?p=v3&demo. Jeśli wyświetli się komunikat „Please disable your ad blocker!", to znaczy, że być może zrobiłeś coś nie tak, jak trzeba, a jeśli nie, to gotowe!
 
-**B) Yandex + Adguard Content Blocker (ACB nie obsługuje wszystkich reguł)**
+**B) Yandex z uBlock Origin i uBlock Protector** (wersja video - https://www.youtube.com/watch?v=XulYmxjJszY)
+
+Zamiast AAK Cont można zainstalować uBlock Protector, który lepiej sobie radzi z większością stron, na których są antyadblocki. Jednakże wadą tego rozwiązania jest to, iż uBlock Protector Extension często ma aktualizacje i niestety te aktualizacje trzeba robić ręcznie za każdym razem powtarzając parę kroków. A więc zaczynamy:
+1. Pobierz i zainstaluj Extension source viewer z https://chrome.google.com/webstore/detail/chrome-extension-source-v/jifpbeccnghkjeaalbbjmodiffmgedin (dotknij — dodaj do Chrome, a następnie — add extension).
+2. Subskrybuj filtr uBlock Protector List z https://jspenguin2017.github.io/uBlockProtector/
+3. Włącz filtr Adblock Warning Removal List w uBlocku.
+4. Wejdź na https://chrome.google.com/webstore/detail/ublock-protector-extensio/ggolfgbegefeeoocgjbmkembbncoadlb.
+5. Dotknij 3 kropek, wybierz Extensions -> Inspect contents of the current browser extension -> Download as zip.
+6. Jeśli pisze „Download complete", to uruchom menedżera plików (np.MiXplorer), a następnie odnajdź pobrany zip (powinien być w katalogu Pamięć wewnętrzna/Download), dotknij i przytrzymaj go, dotknij 3 kropki i wybierz — wypakuj.
+7. Wejdź do poprzednio utworzonego katalogu Rozszerzenia i dotknij na górze na ikonę listy i na wypakuj i wybierz, że chcesz wypakować do osobnego katalogu i dotknij ok.
+8. Zmień nazwę nowo utworzonego katalogu na uBlock_Protector (opcjonalnie).
+9. Wejdź do katalogu uBlock_Protector i usuń katalog _metadata.
+10. Wróć do Yandexa, wpisz do paska adresu - `chrome://extensions` i potwierdź Enterem.
+11. Zaznacz Developer mode, dotknij Load unpacked extension, wybierz Dokumenty/MiXplorer i wejdź do katalogu, w którym masz rozpakowane rozszerzenie (Pamięć wewnętrzna/Rozszerzenia/uBlock_Protector) i wybierz manifest.json.
+12. Sprawdź, czy działa. Wejdź na http://antiblock.org/?p=v3&demo. Jeśli wyświetli się komunikat „Please disable your ad blocker!", to znaczy, że być może zrobiłeś coś nie tak, jak trzeba, a jeśli nie, to gotowe!
+
+**C) Yandex + Adguard Content Blocker (ACB nie obsługuje wszystkich reguł)**
 1. Po zainstalowaniu Yandex Browser możesz wejść w jego ustawienia (settings) i odznaczyć show Yandex Zen (Zen pokazuje newsy z różnych stron, wg zainteresowań, historii, lokalizacji i innych czynników) i show ads above Tableau (to są oczywiście reklamy), następnie wejdź w notifications i odznacz show Tableau in the notifications bar (Tableau to widgety najczęściej odwiedzanych stron, w tym przypadku wyświetlane na pasku). Potem wróć do głównych ustawień i ustaw Shocking ad blocker na Disabled.
 2. Zainstaluj Adguard Content Blocker z Google Play.
 3. Wróć do Yandex, wejdź w jego ustawienia (settings), następnie tapnij na Content blocker extensions i wybierz Adguard Content Blocker.
