@@ -20,7 +20,7 @@ Po poprawnym zainstalowaniu uBlocka nie będzie on automatycznie się aktualizow
 1. Usuń stary uBlock0.chromium.zip.
 2. Pobierz nowy uBlock0.chromium.zip z https://github.com/gorhill/uBlock/releases.
 3. Wypakuj nowy uBlock w te samo miejsce co stary — z nadpisaniem plików.
-4. Włącz Yandex, następnie wpisz do paska adresu `chrome://extensions, potwierdź Enterem i dotknij Reload pod uBlock Origin.
+4. Włącz Yandex, następnie wpisz do paska adresu `chrome://extensions`, potwierdź Enterem i dotknij Reload pod uBlock Origin.
 5. Gotowe!
 
 Do tego zestawu warto jeszcze doinstalować Anti-Adblock Killer Continued, który zajmie się skryptami typu „wyłącz Adblocka, bo inaczej nie pozwolimy ci wejść na stronę". Aby to zrobić:
