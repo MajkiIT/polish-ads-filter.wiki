@@ -1,5 +1,5 @@
 Witaj na wiki polskich filtrów reklam!
-* [Ręczne dodawanie filtrów w ABP](https://github.com/MajkiIT/polish-ads-filter/wiki/R%C4%99czne-dodawanie-filtr%C3%B3w-w-ABP)
+* [Ręczne dodawanie filtrów w ABP & uBO](https://github.com/MajkiIT/polish-ads-filter/wiki/R%C4%99czne-dodawanie-filtr%C3%B3w-w-ABP-&-uBO)
 * [Automatyczne dodawanie filtrów](https://www.certyficate.it/adblock/)
 * [18 sposobów na wyczyszczenie pamięci podręcznej (cache) Twojej przeglądarki internetowej (ang.)](http://www.wikihow.com/Clear-Your-Browser%27s-Cache)
 * [Jak zainstalować uBlock Protector Extension na Firefoksie lub Waterfoksie albo (Chr)Operze?](https://github.com/MajkiIT/polish-ads-filter/wiki/Jak-zainstalowa%C4%87-uBlock-Protector-Extension-na-Firefoksie-lub-Waterfoksie-albo-(Chr)Operze%3F)
