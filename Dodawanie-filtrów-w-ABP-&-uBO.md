@@ -15,7 +15,7 @@ https://filterlists.com/
 
 <ul>
 
-**Adblock Plus**
+#### Adblock Plus
 
 *W miejsce 3 wklejasz adres z listą filtrów (np. `https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/polish-adblock-filters/adblock.txt`)*
 
@@ -24,7 +24,7 @@ https://filterlists.com/
 </ul>
 <ul>
 
-**uBlock Origin**
+#### uBlock Origin
 
 *W miejsce 2 wklejasz adres z listą filtrów (np. `https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/polish-adblock-filters/adblock.txt`)*
 
