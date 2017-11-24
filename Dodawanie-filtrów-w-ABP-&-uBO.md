@@ -12,7 +12,7 @@ https://filterlists.com/
 
 <ul>
 
-W miejsce 3 wklejasz adres filtrów (np. `https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/polish-adblock-filters/adblock.txt`)
+W miejsce 3 wklejasz adres filtrów (np. https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/polish-adblock-filters/adblock.txt)
 
 <ul>
 
