@@ -26,7 +26,7 @@ W miejsce 3 wklejasz adres z listą filtrów (np. `https://raw.githubusercontent
 
 #### uBlock Origin
 
-W miejsce 2 wklejasz adres filtrów (np. `https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/polish-adblock-filters/adblock.txt`)
+W miejsce 2 wklejasz adres z listą filtrów (np. `https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/polish-adblock-filters/adblock.txt`)
 
 
 ![ubo](https://user-images.githubusercontent.com/33114475/33205665-0c446a14-d108-11e7-81cb-91526857411e.png "klikamy w przycisk ustawień")
