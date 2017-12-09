@@ -30,14 +30,14 @@ Zaleta tego jest taka, że jeśli jakaś strona nie działała z AAK Cont, a dal
 ## II. <sub><sup>(CHR)</sup></sub>OPERA (wersja video - <sub><sup>[www.youtube.com/watch?v=R5iB1-6B1A0](https://www.youtube.com/watch?v=R5iB1-6B1A0 "https://www.youtube.com/watch?v=R5iB1-6B1A0")</sup></sub>)
 
 1. Zainstaluj Extension Source Viewer z [**addons.opera.com**/pl/extensions/details/extension-source-viewer/?display=en](https://addons.opera.com/pl/extensions/details/extension-source-viewer/?display=en "https://addons.opera.com/pl/extensions/details/extension-source-viewer/?display=en").
-2. Wejdź na [**chrome.google.com/webstore**/detail/nano-defender/ggolfgbegefeeoocgjbmkembbncoadlb](https://chrome.google.com/webstore/detail/nano-defender/ggolfgbegefeeoocgjbmkembbncoadlb "https://chrome.google.com/webstore/detail/nano-defender/ggolfgbegefeeoocgjbmkembbncoadlb") i kliknij na pasku adresu na ikonkę CRX, a następnie kliknij na install.
-3. Wejdź na `opera://extensions`, a następnie kliknij zainstaluj przy `Nano Defender`, potwierdź jeszcze raz naciskając zainstaluj i ciesz się z działającego `Nano Defendera`!
+2. Wejdź na [**chrome.google.com/webstore**/detail/nano-defender/ggolfgbegefeeoocgjbmkembbncoadlb](https://chrome.google.com/webstore/detail/nano-defender/ggolfgbegefeeoocgjbmkembbncoadlb "https://chrome.google.com/webstore/detail/nano-defender/ggolfgbegefeeoocgjbmkembbncoadlb") i kliknij na pasku adresu na ikonkę CRX, a następnie kliknij na `install`.
+3. Wejdź na `opera://extensions`, a następnie kliknij zainstaluj przy **Nano Defender**, potwierdź jeszcze raz naciskając zainstaluj i ciesz się z działającego **Nano Defendera**!
 
 <details><summary>Alternatywna metoda z użyciem <code>Download Chrome Extension</code>:</summary>
 
 1. Zainstaluj Download Chrome Extension z [**addons.opera.com**/pl/extensions/details/download-chrome-extension-9/?display=en](https://addons.opera.com/pl/extensions/details/download-chrome-extension-9/?display=en "https://addons.opera.com/pl/extensions/details/download-chrome-extension-9/?display=en").
 2. Wejdź na [**chrome.google.com/webstore**/detail/nano-defender/ggolfgbegefeeoocgjbmkembbncoadlb](https://chrome.google.com/webstore/detail/nano-defender/ggolfgbegefeeoocgjbmkembbncoadlb "https://chrome.google.com/webstore/detail/nano-defender/ggolfgbegefeeoocgjbmkembbncoadlb") i kliknij `Dodaj do Opera`.
-3. Wejdź na `opera://extensions`, a następnie kliknij zainstaluj przy `Nano Defender`, potwierdź jeszcze raz naciskając zainstaluj i ciesz się z działającego **Nano Defendera**!
+3. Wejdź na `opera://extensions`, a następnie kliknij zainstaluj przy **Nano Defender**, potwierdź jeszcze raz naciskając zainstaluj i ciesz się z działającego **Nano Defendera**!
 
 </details>
 <br>
