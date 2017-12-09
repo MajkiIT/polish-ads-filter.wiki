@@ -30,20 +30,20 @@ Do tego zestawu warto jeszcze doinstalować Anti-Adblock Killer Continued, któr
 4. Włącz filtr Adblock Warning Removal List w uBlocku.
 5. Sprawdź, czy działa. Wejdź na http://antiblock.org/?p=v3&demo. Jeśli wyświetli się komunikat „Please disable your ad blocker!", to znaczy, że być może zrobiłeś coś nie tak, jak trzeba, a jeśli nie, to gotowe!
 
-**B) Yandex z uBlock Origin i uBlock Protector** (wersja video (instalowanie) -> https://youtu.be/nmEs0J4M-7I, wersja video (aktualizowanie) -> https://youtu.be/k9t9PRDn5MU)
+**B) Yandex z uBlock Origin i Nano Defender** (wersja video (instalowanie) -> https://youtu.be/nmEs0J4M-7I, wersja video (aktualizowanie) -> https://youtu.be/k9t9PRDn5MU)
 
-Zamiast AAK Cont, można zainstalować uBlock Protector, który lepiej sobie radzi z większością stron, na których są antyadblocki. Jednakże wadą tego rozwiązania jest to, iż uBlock Protector Extension często ma aktualizacje i niestety te aktualizacje trzeba robić ręcznie, za każdym razem powtarzając parę kroków. A więc zaczynamy:
+Zamiast AAK Cont, można zainstalować Nano Defender, który lepiej sobie radzi z większością stron, na których są antyadblocki. Jednakże wadą tego rozwiązania jest to, iż Nano Defender często ma aktualizacje i niestety te aktualizacje trzeba robić ręcznie, za każdym razem powtarzając parę kroków. A więc zaczynamy:
 1. Pobierz i zainstaluj Extension source viewer z https://chrome.google.com/webstore/detail/chrome-extension-source-v/jifpbeccnghkjeaalbbjmodiffmgedin (dotknij — dodaj do Chrome, a następnie — add extension).
-2. Subskrybuj filtr uBlock Protector List z https://jspenguin2017.github.io/uBlockProtector/
+2. Subskrybuj filtr Nano Defender z https://jspenguin2017.github.io/uBlockProtector/
 3. Włącz filtr Adblock Warning Removal List w uBlocku.
 4. Wejdź na https://chrome.google.com/webstore/detail/ublock-protector-extensio/ggolfgbegefeeoocgjbmkembbncoadlb.
 5. Dotknij 3 kropek, wybierz Extensions -> Inspect contents of the current browser extension -> Download as zip.
 6. Jeśli pisze „Download complete", to uruchom menedżera plików (np.MiXplorer), a następnie odnajdź pobrany zip (powinien być w katalogu Pamięć wewnętrzna/Download), dotknij i przytrzymaj go, dotknij 3 kropki i wybierz — wypakuj.
 7. Wejdź do poprzednio utworzonego katalogu Rozszerzenia i dotknij na górze na ikonę listy i na wypakuj i wybierz, że chcesz wypakować do osobnego katalogu i dotknij ok.
-8. Zmień nazwę nowo utworzonego katalogu na uBlock_Protector (opcjonalnie).
-9. Wejdź do katalogu uBlock_Protector i usuń katalog _metadata.
+8. Zmień nazwę nowo utworzonego katalogu na Nano_Defender (opcjonalnie).
+9. Wejdź do katalogu Nano_Defender i usuń katalog _metadata.
 10. Wróć do Yandexa, wpisz do paska adresu - `chrome://extensions` i potwierdź Enterem.
-11. Zaznacz Developer mode, dotknij Load unpacked extension, wybierz Dokumenty/MiXplorer i wejdź do katalogu, w którym masz rozpakowane rozszerzenie (Pamięć wewnętrzna/Rozszerzenia/uBlock_Protector) i wybierz manifest.json.
+11. Zaznacz Developer mode, dotknij Load unpacked extension, wybierz Dokumenty/MiXplorer i wejdź do katalogu, w którym masz rozpakowane rozszerzenie (Pamięć wewnętrzna/Rozszerzenia/Nano_Defender) i wybierz manifest.json.
 12. Sprawdź, czy działa. Wejdź na http://antiblock.org/?p=v3&demo. Jeśli wyświetli się komunikat „Please disable your ad blocker!", to znaczy, że być może zrobiłeś coś nie tak, jak trzeba, a jeśli nie, to gotowe!
 
 **C) Yandex + Adguard Content Blocker (ACB nie obsługuje wszystkich reguł)**
