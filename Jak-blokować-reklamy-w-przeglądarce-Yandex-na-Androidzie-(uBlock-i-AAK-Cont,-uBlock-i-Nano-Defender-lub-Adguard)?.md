@@ -32,13 +32,16 @@ Po poprawnym zainstalowaniu uBlocka nie będzie on automatycznie się aktualizow
 
 Do tego zestawu warto jeszcze doinstalować Anti-Adblock Killer Continued, który zajmie się skryptami typu „wyłącz Adblocka, bo inaczej nie pozwolimy ci wejść na stronę". Aby to zrobić:
 1. Do AAK Cont potrzebny będzie ci Violentmonkey (otwartoźródłowy) lub Tampermonkey (zamkniętoźródłowy), więc po uruchomieniu Yandexa wejdź na [chrome.google.com/webstore](https://chrome.google.com/webstore "https://chrome.google.com/webstore"), następnie wpisz to, co wolisz mieć i dotknij — dodaj do Chrome, a następnie — **add extension**.
-2. Zainstaluj skrypt AAK Cont z: [xuhaiyang1234.gitlab.io/AAK-Cont/dist/aak-cont-script-ubo.user.js](https://xuhaiyang1234.gitlab.io/AAK-Cont/dist/aak-cont-script-ubo.user.js "https://xuhaiyang1234.gitlab.io/AAK-Cont/dist/aak-cont-script-ubo.user.js").
-3. Subskrybuj filtr AAK Cont z: [xuhaiyang1234.gitlab.io/AAK-Cont/index.html#filterlist](https://xuhaiyang1234.gitlab.io/AAK-Cont/index.html#filterlist "https://xuhaiyang1234.gitlab.io/AAK-Cont/index.html#filterlist").
+2. Zainstaluj skrypt AAK Cont z:  
+  [`xuhaiyang1234.gitlab.io/AAK-Cont/dist/aak-cont-script-ubo.user.js`](https://xuhaiyang1234.gitlab.io/AAK-Cont/dist/aak-cont-script-ubo.user.js "https://xuhaiyang1234.gitlab.io/AAK-Cont/dist/aak-cont-script-ubo.user.js").
+3. Subskrybuj filtr AAK Cont z:  
+  [`xuhaiyang1234.gitlab.io/AAK-Cont/index.html#filterlist`](https://xuhaiyang1234.gitlab.io/AAK-Cont/index.html#filterlist "https://xuhaiyang1234.gitlab.io/AAK-Cont/index.html#filterlist").
 4. Włącz filtr **Adblock Warning Removal List** w uBlocku.
 5. Sprawdź, czy działa. Wejdź na [antiblock.org/?p=v3&demo](http://antiblock.org/?p=v3&demo "http://antiblock.org/?p=v3&demo"). Jeśli wyświetli się komunikat „Please disable your ad blocker!", to znaczy, że być może zrobiłeś coś nie tak, jak trzeba, a jeśli nie, to gotowe!
 
 ## B) Yandex z uBlock Origin i Nano Defender
-(wersja wideo (instalowanie) :arrow_right: [www.youtube.com/watch?v=nmEs0J4M-7I](https://www.youtube.com/watch?v=nmEs0J4M-7I "https://www.youtube.com/watch?v=nmEs0J4M-7I"), wersja wideo (aktualizowanie) :arrow_right: [www.youtube.com/watch?v=k9t9PRDn5MU](https://www.youtube.com/watch?v=k9t9PRDn5MU "https://www.youtube.com/watch?v=k9t9PRDn5MU"))
+(wersja wideo (instalowanie) :arrow_right: [www.youtube.com/watch?v=nmEs0J4M-7I](https://www.youtube.com/watch?v=nmEs0J4M-7I "https://www.youtube.com/watch?v=nmEs0J4M-7I"))   
+(wersja wideo (aktualizowanie) :arrow_right: [www.youtube.com/watch?v=k9t9PRDn5MU](https://www.youtube.com/watch?v=k9t9PRDn5MU "https://www.youtube.com/watch?v=k9t9PRDn5MU"))
 
 Zamiast AAK Cont, można zainstalować Nano Defender, który lepiej sobie radzi z większością stron, na których są antyadblocki. Jednakże wadą tego rozwiązania jest to, iż Nano Defender często ma aktualizacje i niestety te aktualizacje trzeba robić ręcznie, za każdym razem powtarzając parę kroków. A więc zaczynamy:
 1. Pobierz i zainstaluj **Extension source viewer** z [chrome.google.com/webstore/detail/chrome-extension-source-v/jifpbeccnghkjeaalbbjmodiffmgedin](https://chrome.google.com/webstore/detail/chrome-extension-source-v/jifpbeccnghkjeaalbbjmodiffmgedin "https://chrome.google.com/webstore/detail/chrome-extension-source-v/jifpbeccnghkjeaalbbjmodiffmgedin") (dotknij — **dodaj do Chrome**, a następnie — **add extension**).
