@@ -2,7 +2,7 @@ Jak zapewne zauważyliście, jeśli wyszukacie coś przez Google i klikniecie to
 ```
 https://www.google.pl/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwicuJ6puKTVAhUhOpoKHYkgDloQFggtMAA&url=http%3A%2F%2Fsatkurier.pl%2F&usg=AFQjCNEeq3O247Wi2FAi-bpj93P2S1Sjxw
 ```
-Na szczęście da się temu zapobiec, wystarczy tylko zainstalować magiczne rozszerzenie Google search link fix.
+Na szczęście da się temu zapobiec, wystarczy tylko zainstalować magiczne rozszerzenie **Google search link fix**.
 
 |Przeglądarka | Dodatek |
 | ----------- | ------- |
