@@ -27,7 +27,8 @@ Zaleta tego jest taka, że jeśli jakaś strona nie działała z AAK Cont, a dal
 > - `a.inject` and `a.injectWithRuntime`, as well as every function that depends on them, will trip on Firefox CSP. The standard says extensions are excluded from CSP, so this is a bug in Firefox, but they seems to be not fixing it. 
 > - Firefox does not allow redirecting to data URL for XMLHttpRequest, which breaks some of author's solutions.
 
-## II. <sub><sup>(CHR)</sup></sub>OPERA (wersja video - <sub><sup>[www.youtube.com/watch?v=R5iB1-6B1A0](https://www.youtube.com/watch?v=R5iB1-6B1A0 "https://www.youtube.com/watch?v=R5iB1-6B1A0")</sup></sub>)
+## II. <sub><sup>(CHR)</sup></sub>OPERA
+(wersja wideo - [www.youtube.com/watch?v=R5iB1-6B1A0](https://www.youtube.com/watch?v=R5iB1-6B1A0 "https://www.youtube.com/watch?v=R5iB1-6B1A0"))
 
 1. Zainstaluj **Extension Source Viewer** z [**addons.opera.com**/pl/extensions/details/extension-source-viewer/?display=en](https://addons.opera.com/pl/extensions/details/extension-source-viewer/?display=en "https://addons.opera.com/pl/extensions/details/extension-source-viewer/?display=en").
 2. Wejdź na [**chrome.google.com/webstore**/detail/nano-defender/ggolfgbegefeeoocgjbmkembbncoadlb](https://chrome.google.com/webstore/detail/nano-defender/ggolfgbegefeeoocgjbmkembbncoadlb "https://chrome.google.com/webstore/detail/nano-defender/ggolfgbegefeeoocgjbmkembbncoadlb") i kliknij na pasku adresu na ikonkę **CRX**, a następnie kliknij na `install`.
