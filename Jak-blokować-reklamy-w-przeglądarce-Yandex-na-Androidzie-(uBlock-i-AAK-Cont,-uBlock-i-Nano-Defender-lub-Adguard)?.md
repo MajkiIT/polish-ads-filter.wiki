@@ -1,9 +1,11 @@
 # Spis  treści:
-* [**Najlepszy sposób — Yandex z uBlock Origin i AAK Cont**](#a-najlepszy-spos%C3%B3b--yandex-z-ublock-origin-i-aak-cont)
-* [**Yandex z uBlock Origin i Nano Defender**](#b-yandex-z-ublock-origin-i-nano-defender)
-* [**Yandex + Adguard Content Blocker (ACB nie obsługuje wszystkich reguł)**](#c-yandex--adguard-content-blocker-acb-nie-obs%C5%82uguje-wszystkich-regu%C5%82)
+  * [**A) Yandex z uBlock Origin i AAK Cont**](#a-yandex-z-ublock-origin-i-aak-cont)
+  * [**B) Yandex z uBlock Origin i Nano Defender**](#b-yandex-z-ublock-origin-i-nano-defender)
+  * [**C)Yandex + Adguard Content Blocker (ACB nie obsługuje wszystkich reguł)**](#c-yandex--adguard-content-blocker-acb-nie-obs%C5%82uguje-wszystkich-regu%C5%82)
 
-## A) Najlepszy sposób — Yandex z uBlock Origin i AAK Cont
+
+## A) Yandex z uBlock Origin i AAK Cont
+<sup><sub>(lista porzucona na rzecz stworzenia "dodatku Adblock Protector 2", więc z czasem będzie skuteczna jak ta od Reek)</sub></sup>
 
 (wersja wideo - [www.youtube.com/watch?v=DgSkfzSb5BI](https://www.youtube.com/watch?v=DgSkfzSb5BI "https://www.youtube.com/watch?v=DgSkfzSb5BI"))
 
@@ -12,26 +14,26 @@ Aby zainstalować uBlock Origin dla Yandexa, powinieneś wykonać parę kroków:
 
 1. Po zainstalowaniu Yandex Browser możesz wejść w jego ustawienia (settings) i odznaczyć show Yandex Zen (Zen pokazuje newsy z różnych stron, wg. zainteresowań, historii, lokalizacji i innych czynników) i show ads above Tableau (to są oczywiście reklamy), następnie wejdź w notifications i odznacz show Tableau in the notifications bar (Tableau to widgety najczęściej odwiedzanych stron, w tym przypadku wyświetlane na pasku). Potem wróć do głównych ustawień i ustaw Shocking ad blocker na Disabled.
 2. Potrzebny będzie eksplorator/menedżer plików. Jeśli nie masz żadnego, to polecam MiXplorer, którego pobierzesz z [xda-developers](https://forum.xda-developers.com/showthread.php?t=1523691 "https://forum.xda-developers.com/showthread.php?t=1523691") lub aplikacji XDA Labs. A spolszczenie do MiXplorer pobierzesz [stąd](http://www.mixplorer.com/language "http://www.mixplorer.com/language").
-3. Pobierz uBlock0.chromium.zip z [github.com/gorhill/uBlock/releases](/gorhill/uBlock/releases "https://github.com/gorhill/uBlock/releases").
-4. Po pobraniu włącz MiXplorer, wejdź do katalogu, w którym plik się pobrał, prawdopodobnie jest to Pamięć wewnętrzna/Download, odnajdź pobranego zipa, dotknij i przytrzymaj go, dotknij 3 kropki i wybierz — wypakuj.
-5. Utwórz nowy katalog w dowolnym katalogu (dotknij + i katalog), wpisz jakąś nazwę, np. Rozszerzenia.
+3. Pobierz **`uBlock0.chromium.zip`** z [github.com/gorhill/uBlock/releases](/gorhill/uBlock/releases "https://github.com/gorhill/uBlock/releases").
+4. Po pobraniu włącz MiXplorer, wejdź do katalogu, w którym plik się pobrał, prawdopodobnie jest to Pamięć wewnętrzna/Download, odnajdź pobranego zipa, **dotknij** i **przytrzymaj go**, dotknij 3 kropki i wybierz — **wypakuj**.
+5. **Utwórz nowy katalog** w dowolnym katalogu (dotknij + i katalog), wpisz jakąś nazwę, np. Rozszerzenia.
 6. Wejdź do poprzednio utworzonego katalogu Rozszerzenia i dotknij na górze na ikonę listy i na wypakuj i wybierz, że chcesz wypakować do bieżącego katalogu i dotknij ok.
 7. Wróć do Yandexa, wpisz do paska adresu - `chrome://extensions` i potwierdź Enterem.
-8. Zaznacz Developer mode, dotknij Load unpacked extension, wybierz MiXplorer i wejdź do katalogu, w którym masz rozpakowane rozszerzenie (Pamięć wewnętrzna/Rozszerzenia/uBlock0.chromium) i wybierz manifest.json.
-9. Dotknij options przy uBlocku lub 3 kropki, a potem Extensions i wybierz uBlock Origin oraz dotknij zębatki, by wejść w ustawienia uBlocka.
+8. Zaznacz **Developer mode**, dotknij **Load unpacked extension**, wybierz MiXplorer i wejdź do katalogu, w którym masz rozpakowane rozszerzenie (Pamięć wewnętrzna/Rozszerzenia/uBlock0.chromium) i wybierz **`manifest.json`**.
+9. Dotknij **options** przy uBlocku lub 3 kropki, a potem **Extensions** i wybierz uBlock Origin oraz dotknij **zębatki**, by wejść w ustawienia uBlocka.
 10. Wybierz filtry, jakie chcesz. A jeśli 2 polskie ci nie wystarczają, to wejdź na [certyficate.it/adblock](https://www.certyficate.it/adblock/) i subskrybuj dodatkowe.
 11. Po włączeniu filtrów sprawdź, czy uBlock Origin działa. Wejdź np. na [wp.pl](https://wp.pl), jeśli tam nie ma reklam, to znaczy, że uBlock Origin działa. A jeśli są, to być może zrobiłeś coś nie tak, jak trzeba.
 12. Gotowe!
 
 Po poprawnym zainstalowaniu uBlocka nie będzie on automatycznie się aktualizował. Za każdym razem, jak pojawi się aktualizacja, należy to zrobić ręcznie zgodnie z instrukcją:
-1. Usuń stary uBlock0.chromium.zip.
-2. Pobierz nowy uBlock0.chromium.zip z [github.com/gorhill/uBlock/releases](/gorhill/uBlock/releases "https://github.com/gorhill/uBlock/releases").
-3. Wypakuj nowy uBlock w te samo miejsce co stary — z nadpisaniem plików.
+1. Usuń stary **`uBlock0.chromium.zip`**.
+2. Pobierz nowy **`uBlock0.chromium.zip`** z [github.com/gorhill/uBlock/releases](/gorhill/uBlock/releases "https://github.com/gorhill/uBlock/releases").
+3. **Wypakuj** nowy uBlock w te samo miejsce co stary — z **nadpisaniem** plików.
 4. Włącz Yandex, następnie wpisz do paska adresu `chrome://extensions`, potwierdź Enterem i dotknij **Reload** pod uBlock Origin.
 5. Gotowe!
 
 Do tego zestawu warto jeszcze doinstalować Anti-Adblock Killer Continued, który zajmie się skryptami typu „wyłącz Adblocka, bo inaczej nie pozwolimy ci wejść na stronę". Aby to zrobić:
-1. Do AAK Cont potrzebny będzie ci Violentmonkey (otwartoźródłowy) lub Tampermonkey (zamkniętoźródłowy), więc po uruchomieniu Yandexa wejdź na [chrome.google.com/webstore](https://chrome.google.com/webstore "https://chrome.google.com/webstore"), następnie wpisz to, co wolisz mieć i dotknij — dodaj do Chrome, a następnie — **add extension**.
+1. Do AAK Cont potrzebny będzie ci **Violentmonkey** (otwartoźródłowy) lub **Tampermonkey** (zamkniętoźródłowy), więc po uruchomieniu Yandexa wejdź na [chrome.google.com/webstore](https://chrome.google.com/webstore "https://chrome.google.com/webstore"), następnie wpisz to, co wolisz mieć i dotknij — dodaj do Chrome, a następnie — **add extension**.
 2. Zainstaluj skrypt AAK Cont z:  
   [`xuhaiyang1234.gitlab.io/AAK-Cont/dist/aak-cont-script-ubo.user.js`](https://xuhaiyang1234.gitlab.io/AAK-Cont/dist/aak-cont-script-ubo.user.js "https://xuhaiyang1234.gitlab.io/AAK-Cont/dist/aak-cont-script-ubo.user.js").
 3. Subskrybuj filtr AAK Cont z:  
