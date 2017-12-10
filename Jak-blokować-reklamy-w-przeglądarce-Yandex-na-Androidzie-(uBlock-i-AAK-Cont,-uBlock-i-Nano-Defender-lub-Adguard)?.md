@@ -1,11 +1,11 @@
 # Spis  treści:
   * [**A) Yandex z uBlock Origin i AAK Cont**](#a-yandex-z-ublock-origin-i-aak-cont)
   * [**B) Yandex z uBlock Origin i Nano Defender**](#b-yandex-z-ublock-origin-i-nano-defender)
-  * [**C)Yandex + Adguard Content Blocker (ACB nie obsługuje wszystkich reguł)**](#c-yandex--adguard-content-blocker-acb-nie-obs%C5%82uguje-wszystkich-regu%C5%82)
+  * [**C) Yandex + Adguard Content Blocker (ACB nie obsługuje wszystkich reguł)**](#c-yandex--adguard-content-blocker-acb-nie-obs%C5%82uguje-wszystkich-regu%C5%82)
 
 
 ## A) Yandex z uBlock Origin i AAK Cont
-<sup><sub>(lista porzucona na rzecz stworzenia "dodatku Adblock Protector 2", więc z czasem będzie skuteczna jak ta od Reek)</sub></sup>
+<sup><sub>(lista porzucona na rzecz stworzenia "rozszerzenia Adblock Protector 2", więc z czasem będzie skuteczna jak ta od Reek)</sub></sup>
 
 (wersja wideo - [www.youtube.com/watch?v=DgSkfzSb5BI](https://www.youtube.com/watch?v=DgSkfzSb5BI "https://www.youtube.com/watch?v=DgSkfzSb5BI"))
 
