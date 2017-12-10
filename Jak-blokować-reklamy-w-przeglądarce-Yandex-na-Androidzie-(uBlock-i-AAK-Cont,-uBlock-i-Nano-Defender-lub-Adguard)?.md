@@ -47,11 +47,11 @@ Do tego zestawu warto jeszcze doinstalować Anti-Adblock Killer Continued, któr
 
 Zamiast AAK Cont, można zainstalować Nano Defender, który lepiej sobie radzi z większością stron, na których są antyadblocki. Jednakże wadą tego rozwiązania jest to, iż Nano Defender często ma aktualizacje i niestety te aktualizacje trzeba robić ręcznie, za każdym razem powtarzając parę kroków. A więc zaczynamy:
 1. Pobierz i zainstaluj **Extension source viewer** z [chrome.google.com/webstore/detail/chrome-extension-source-v/jifpbeccnghkjeaalbbjmodiffmgedin](https://chrome.google.com/webstore/detail/chrome-extension-source-v/jifpbeccnghkjeaalbbjmodiffmgedin "https://chrome.google.com/webstore/detail/chrome-extension-source-v/jifpbeccnghkjeaalbbjmodiffmgedin") (dotknij — **dodaj do Chrome**, a następnie — **add extension**).
-2. Subskrybuj filtr Nano Defender z [jspenguin2017.github.io/uBlockProtector/](https://jspenguin2017.github.io/uBlockProtector/ "https://jspenguin2017.github.io/uBlockProtector/")
+2. Subskrybuj filtr Nano Defender z [jspenguin2017.github.io/uBlockProtector/](https://jspenguin2017.github.io/uBlockProtector/ "https://jspenguin2017.github.io/uBlockProtector/").
 3. Włącz filtr Adblock Warning Removal List w uBlocku.
 4. Wejdź do panelu sterowania uBlocka, zaznacz **Jestem zaawansowanym użytkownikiem**, a następnie kliknij na zębatkę, która się pojawiła.
 5. Zamień **unset** obok **userResourcesLocation** na **https://raw.githubusercontent.com/NanoAdblocker/NanoFilters/master/NanoFilters/NanoResources.txt**.
-6. Zasubskrybuj filtry Nano z abp://subscribe/?location=https://raw.githubusercontent.com/NanoAdblocker/NanoFilters/master/NanoFilters/NanoBase.txt&title=Nano%20filters.
+6. Zasubskrybuj Nano filters z [jspenguin2017.github.io/uBlockProtector/](https://jspenguin2017.github.io/uBlockProtector/ "https://jspenguin2017.github.io/uBlockProtector/").
 7. Wejdź na [chrome.google.com/webstore/detail/ublock-protector-extensio/ggolfgbegefeeoocgjbmkembbncoadlb](https://chrome.google.com/webstore/detail/ublock-protector-extensio/ggolfgbegefeeoocgjbmkembbncoadlb "https://chrome.google.com/webstore/detail/ublock-protector-extensio/ggolfgbegefeeoocgjbmkembbncoadlb").
 8. Dotknij 3 kropek, wybierz **Extensions** :arrow_right: **Inspect contents of the current browser extension** :arrow_right: **Download as zip**.
 9. Jeśli pisze „Download complete", to **uruchom menedżera plików** (np. MiXplorer), a następnie odnajdź pobrany zip (powinien być w katalogu Pamięć wewnętrzna/Download), **dotknij** i **przytrzymaj go**, dotknij 3 kropki i wybierz — **wypakuj**.
