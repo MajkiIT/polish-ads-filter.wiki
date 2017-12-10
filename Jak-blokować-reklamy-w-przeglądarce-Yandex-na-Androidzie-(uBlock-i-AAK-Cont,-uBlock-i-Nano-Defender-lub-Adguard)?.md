@@ -49,15 +49,18 @@ Zamiast AAK Cont, można zainstalować Nano Defender, który lepiej sobie radzi 
 1. Pobierz i zainstaluj **Extension source viewer** z [chrome.google.com/webstore/detail/chrome-extension-source-v/jifpbeccnghkjeaalbbjmodiffmgedin](https://chrome.google.com/webstore/detail/chrome-extension-source-v/jifpbeccnghkjeaalbbjmodiffmgedin "https://chrome.google.com/webstore/detail/chrome-extension-source-v/jifpbeccnghkjeaalbbjmodiffmgedin") (dotknij — **dodaj do Chrome**, a następnie — **add extension**).
 2. Subskrybuj filtr Nano Defender z [jspenguin2017.github.io/uBlockProtector/](https://jspenguin2017.github.io/uBlockProtector/ "https://jspenguin2017.github.io/uBlockProtector/")
 3. Włącz filtr Adblock Warning Removal List w uBlocku.
-4. Wejdź na [chrome.google.com/webstore/detail/ublock-protector-extensio/ggolfgbegefeeoocgjbmkembbncoadlb](https://chrome.google.com/webstore/detail/ublock-protector-extensio/ggolfgbegefeeoocgjbmkembbncoadlb "https://chrome.google.com/webstore/detail/ublock-protector-extensio/ggolfgbegefeeoocgjbmkembbncoadlb").
-5. Dotknij 3 kropek, wybierz **Extensions** :arrow_right: **Inspect contents of the current browser extension** :arrow_right: **Download as zip**.
-6. Jeśli pisze „Download complete", to **uruchom menedżera plików** (np. MiXplorer), a następnie odnajdź pobrany zip (powinien być w katalogu Pamięć wewnętrzna/Download), **dotknij** i **przytrzymaj go**, dotknij 3 kropki i wybierz — **wypakuj**.
-7. Wejdź do poprzednio utworzonego katalogu Rozszerzenia i dotknij na górze na ikonę listy i na wypakuj i wybierz, że chcesz wypakować do osobnego katalogu i dotknij ok.
-8. Zmień nazwę nowo utworzonego katalogu na Nano_Defender (opcjonalnie).
-9. Wejdź do katalogu Nano_Defender i usuń katalog _metadata.
-10. Wróć do Yandexa, wpisz do paska adresu - `chrome://extensions` i potwierdź Enterem.
-11. Zaznacz Developer mode, dotknij Load unpacked extension, wybierz Dokumenty/MiXplorer i wejdź do katalogu, w którym masz rozpakowane rozszerzenie (Pamięć wewnętrzna/Rozszerzenia/Nano_Defender) i wybierz manifest.json.
-12. Sprawdź, czy działa. Wejdź na [antiblock.org/?p=v3&demo](http://antiblock.org/?p=v3&demo "http://antiblock.org/?p=v3&demo"). Jeśli wyświetli się komunikat _„Please disable your ad blocker!"_, to znaczy, że być może zrobiłeś coś nie tak, jak trzeba, a jeśli nie, to gotowe!
+4. Wejdź do panelu sterowania uBlocka, zaznacz **Jestem zaawansowanym użytkownikiem**, a następnie kliknij na zębatkę, która się pojawiła.
+5. Zamień **unset** obok **userResourcesLocation** na **https://raw.githubusercontent.com/NanoAdblocker/NanoFilters/master/NanoFilters/NanoResources.txt**.
+6. Zasubskrybuj filtry Nano z abp://subscribe/?location=https://raw.githubusercontent.com/NanoAdblocker/NanoFilters/master/NanoFilters/NanoBase.txt&title=Nano%20filters.
+7. Wejdź na [chrome.google.com/webstore/detail/ublock-protector-extensio/ggolfgbegefeeoocgjbmkembbncoadlb](https://chrome.google.com/webstore/detail/ublock-protector-extensio/ggolfgbegefeeoocgjbmkembbncoadlb "https://chrome.google.com/webstore/detail/ublock-protector-extensio/ggolfgbegefeeoocgjbmkembbncoadlb").
+8. Dotknij 3 kropek, wybierz **Extensions** :arrow_right: **Inspect contents of the current browser extension** :arrow_right: **Download as zip**.
+9. Jeśli pisze „Download complete", to **uruchom menedżera plików** (np. MiXplorer), a następnie odnajdź pobrany zip (powinien być w katalogu Pamięć wewnętrzna/Download), **dotknij** i **przytrzymaj go**, dotknij 3 kropki i wybierz — **wypakuj**.
+10. Wejdź do poprzednio utworzonego katalogu Rozszerzenia i dotknij na górze na ikonę listy i na wypakuj i wybierz, że chcesz wypakować do osobnego katalogu i dotknij ok.
+11. Zmień nazwę nowo utworzonego katalogu na Nano_Defender (opcjonalnie).
+12. Wejdź do katalogu Nano_Defender i usuń katalog _metadata.
+13. Wróć do Yandexa, wpisz do paska adresu - `chrome://extensions` i potwierdź Enterem.
+14. Zaznacz Developer mode, dotknij Load unpacked extension, wybierz Dokumenty/MiXplorer i wejdź do katalogu, w którym masz rozpakowane rozszerzenie (Pamięć wewnętrzna/Rozszerzenia/Nano_Defender) i wybierz manifest.json.
+15. Sprawdź, czy działa. Wejdź na [antiblock.org/?p=v3&demo](http://antiblock.org/?p=v3&demo "http://antiblock.org/?p=v3&demo"). Jeśli wyświetli się komunikat _„Please disable your ad blocker!"_, to znaczy, że być może zrobiłeś coś nie tak, jak trzeba, a jeśli nie, to gotowe!
 
 ## C) Yandex + Adguard Content Blocker (ACB nie obsługuje wszystkich reguł)
 
