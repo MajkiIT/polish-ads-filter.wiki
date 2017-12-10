@@ -2,7 +2,7 @@
 
 1. Zainstaluj **Chrome Store Foxified** z [**addons.mozilla.org**/pl/firefox/addon/chrome-store-foxified/](https://addons.mozilla.org/pl/firefox/addon/chrome-store-foxified/ "https://addons.mozilla.org/pl/firefox/addon/chrome-store-foxified/") i uruchom ponownie Waterfoksa.
 2. Wejdź w `about:config`, znajdź `xpinstall.signatures.required` i ustaw na `false`.
-3. Wejdź na [**chrome.google.com/webstore/**detail/nano-defender/ggolfgbegefeeoocgjbmkembbncoadlb](https://chrome.google.com/webstore/detail/nano-defender/ggolfgbegefeeoocgjbmkembbncoadlb "https://chrome.google.com/webstore/detail/nano-defender/ggolfgbegefeeoocgjbmkembbncoadlb") i kliknij `add to Firefox`, a następnie `save unsigned addon to file`.
+3. Wejdź na [**chrome.google.com/webstore**/detail/nano-defender/ggolfgbegefeeoocgjbmkembbncoadlb](https://chrome.google.com/webstore/detail/nano-defender/ggolfgbegefeeoocgjbmkembbncoadlb "https://chrome.google.com/webstore/detail/nano-defender/ggolfgbegefeeoocgjbmkembbncoadlb") i kliknij `add to Firefox`, a następnie `save unsigned addon to file`.
 4. Przeciągnij zapisany plik xpi na pasek adresu i zgódź się na instalację.
 5. Uruchom ponownie Waterfoksa i ciesz się z działającego **Nano Defender**. Tylko pamiętaj, że twórca rozszerzenia nie udziela wsparcia dla tych przeglądarek internetowych.
 
