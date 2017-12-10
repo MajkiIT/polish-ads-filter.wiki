@@ -1,4 +1,4 @@
-### 1. Automatycznie
+## 1. Automatycznie
 
 <ul>
 
@@ -8,7 +8,7 @@
 
 </ul>
 
-### 2. Ręcznie
+## 2. Ręcznie
 
 <ul>
 
