@@ -1,10 +1,11 @@
-Witaj na wiki polskich filtrów reklam!
+Witaj na wiki polskich filtrów bez reklam!
 
 ---
 
 Podstawowe
 
 <ul>
+
 [Dodawanie filtrów w ABP & uBO](https://github.com/MajkiIT/polish-ads-filter/wiki/Dodawanie-filtr%C3%B3w-w-ABP-&-uBO)
 
 [18 sposobów na wyczyszczenie pamięci podręcznej (cache) Twojej przeglądarki internetowej (ang.)](http://www.wikihow.com/Clear-Your-Browser%27s-Cache)
@@ -19,6 +20,7 @@ Podstawowe
 Zaawansowane
 
 <ul>
+
 [Jak zainstalować Nano Defender na Waterfoksie albo (Chr)Operze?](https://github.com/MajkiIT/polish-ads-filter/wiki/Jak-zainstalowa%C4%87-Nano-Defender-na-Waterfoksie-albo-(Chr)Operze%3F)
 
 [Jak blokować reklamy w przeglądarce Yandex na Androidzie (uBlock i AAK Cont, uBlock i Nano Defender lub Adguard)?](https://github.com/MajkiIT/polish-ads-filter/wiki/Jak-blokowa%C4%87-reklamy-w-przegl%C4%85darce-Yandex-na-Androidzie-(uBlock-i-AAK-Cont,-uBlock-i-Nano-Defender-lub-Adguard)%3F)
