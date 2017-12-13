@@ -64,8 +64,8 @@ Zamiast AAK Cont, można zainstalować Nano Defender, który lepiej sobie radzi 
 
 ## C) Yandex + Adguard Content Blocker (ACB nie obsługuje wszystkich reguł)
 
-1. Po zainstalowaniu Yandex Browser możesz wejść w jego ustawienia (settings) i odznaczyć show Yandex Zen (Zen pokazuje newsy z różnych stron, wg zainteresowań, historii, lokalizacji i innych czynników) i show ads above Tableau (to są oczywiście reklamy), następnie wejdź w notifications i odznacz show Tableau in the notifications bar (Tableau to widgety najczęściej odwiedzanych stron, w tym przypadku wyświetlane na pasku). Potem wróć do głównych ustawień i ustaw Shocking ad blocker na Disabled.
-2. Zainstaluj Adguard Content Blocker z Google Play.
-3. Wróć do Yandex, wejdź w jego ustawienia (settings), następnie tapnij na Content blocker extensions i wybierz Adguard Content Blocker.
-4. Uruchom Adguard Content Blocker, następnie wejdź w filters i wybierz filtry, jakie chcesz. Jeśli nie ma tam filtrów, których szukasz, to tapnij 3 kreski, następnie user filter i import, a potem wpisz URL do filtru.
+1. Po zainstalowaniu Yandex Browser możesz wejść w jego **ustawienia** (settings) i **odznaczyć** `show Yandex Zen` (Zen pokazuje newsy z różnych stron, wg zainteresowań, historii, lokalizacji i innych czynników) i `show ads above Tableau` (to są oczywiście reklamy), następnie **wejdź w notifications** i **odznacz** `show Tableau in the notifications bar` (Tableau to widgety najczęściej odwiedzanych stron, w tym przypadku wyświetlane na pasku). Potem wróć do głównych ustawień i ustaw Shocking ad blocker na **Disabled**.
+2. **Zainstaluj** Adguard Content Blocker z Google Play.
+3. Wróć do Yandex, wejdź w jego **ustawienia** (settings), następnie tapnij na `Content blocker extensions` i wybierz Adguard Content Blocker.
+4. **Uruchom** Adguard Content Blocker, następnie **wejdź** w filters i wybierz filtry, jakie chcesz. Jeśli nie ma tam filtrów, których szukasz, to tapnij 3 kreski, następnie user filter i import, a potem wpisz URL do filtru.
 5. Sprawdź, czy działa, jeśli tak, to gotowe! A jeśli nie, to być może zrobiłeś coś nie tak, jak trzeba.
