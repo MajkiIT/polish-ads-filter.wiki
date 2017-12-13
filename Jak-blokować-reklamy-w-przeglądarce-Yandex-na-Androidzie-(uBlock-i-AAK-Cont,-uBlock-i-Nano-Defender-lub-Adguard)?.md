@@ -53,9 +53,11 @@ Zamiast AAK Cont, można zainstalować Nano Defender, który lepiej sobie radzi 
 5. Zamień **unset** obok **userResourcesLocation** na 
    
    <a href="https://raw.githubusercontent.com/NanoAdblocker/NanoFilters/master/NanoFilters/NanoResources.txt">
+   
    ```
    https://raw.githubusercontent.com/NanoAdblocker/NanoFilters/master/NanoFilters/NanoResources.txt
    ```
+   
    </a>
 6. Zasubskrybuj Nano filters i opcjonalnie Nano filters – Timer bypassing z [jspenguin2017.github.io/uBlockProtector](https://jspenguin2017.github.io/uBlockProtector/ "https://jspenguin2017.github.io/uBlockProtector/").
 7. Wejdź na [chrome.google.com/webstore/detail/ublock-protector-extensio/ggolfgbegefeeoocgjbmkembbncoadlb](https://chrome.google.com/webstore/detail/ublock-protector-extensio/ggolfgbegefeeoocgjbmkembbncoadlb "https://chrome.google.com/webstore/detail/ublock-protector-extensio/ggolfgbegefeeoocgjbmkembbncoadlb").
