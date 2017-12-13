@@ -13,7 +13,7 @@
 
 #### Adblock Plus
 
-* W miejsce 3 wklejasz adres z listą filtrów np.:  
+* W miejsce 3 wklejasz adres z listą filtrów np.
    ```
    https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/polish-adblock-filters/adblock.txt
    ```
