@@ -26,4 +26,6 @@ Zaawansowane
 [Jak blokować reklamy w przeglądarce Yandex na Androidzie (uBlock i AAK Cont, uBlock i Nano Defender lub Adguard)?](https://github.com/MajkiIT/polish-ads-filter/wiki/Jak-blokowa%C4%87-reklamy-w-przegl%C4%85darce-Yandex-na-Androidzie-(uBlock-i-AAK-Cont,-uBlock-i-Nano-Defender-lub-Adguard)%3F)
 </ul>
 
+---
+
 [Potrzebujesz dowiedzieć się czegoś więcej? Skontaktuj się z nami przez komunikator Discord](http://ds.certyficate.it)
