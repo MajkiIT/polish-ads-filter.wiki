@@ -50,7 +50,10 @@ Zamiast AAK Cont, można zainstalować Nano Defender, który lepiej sobie radzi 
 2. Subskrybuj filtr Nano Defender z [jspenguin2017.github.io/uBlockProtector](https://jspenguin2017.github.io/uBlockProtector/ "https://jspenguin2017.github.io/uBlockProtector/").
 3. Włącz filtr Adblock Warning Removal List w uBlocku.
 4. Wejdź do panelu sterowania uBlocka, zaznacz **Jestem zaawansowanym użytkownikiem**, a następnie kliknij na zębatkę, która się pojawiła.
-5. Zamień **unset** obok **userResourcesLocation** na `https://raw.githubusercontent.com/NanoAdblocker/NanoFilters/master/NanoFilters/NanoResources.txt`
+5. Zamień **unset** obok **userResourcesLocation** na 
+   ```
+   https://raw.githubusercontent.com/NanoAdblocker/NanoFilters/master/NanoFilters/NanoResources.txt
+   ```
 6. Zasubskrybuj Nano filters i opcjonalnie Nano filters – Timer bypassing z [jspenguin2017.github.io/uBlockProtector](https://jspenguin2017.github.io/uBlockProtector/ "https://jspenguin2017.github.io/uBlockProtector/").
 7. Wejdź na [chrome.google.com/webstore/detail/ublock-protector-extensio/ggolfgbegefeeoocgjbmkembbncoadlb](https://chrome.google.com/webstore/detail/ublock-protector-extensio/ggolfgbegefeeoocgjbmkembbncoadlb "https://chrome.google.com/webstore/detail/ublock-protector-extensio/ggolfgbegefeeoocgjbmkembbncoadlb").
 8. Dotknij 3 kropek, wybierz **Extensions** :arrow_right: **Inspect contents of the current browser extension** :arrow_right: **Download as zip**.
