@@ -2,7 +2,7 @@
 
 <ul>
 
-[www.certyficate.it/adblock/](https://www.certyficate.it/adblock/ "https://www.certyficate.it/adblock/")
+[certyficate.it/adblock](https://www.certyficate.it/adblock/ "https://www.certyficate.it/adblock/")
  | [filterlists.com](https://filterlists.com/ "https://filterlists.com/")
 
 </ul>
