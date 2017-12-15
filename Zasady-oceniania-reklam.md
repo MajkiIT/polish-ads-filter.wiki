@@ -40,7 +40,7 @@ Polska lista AdBlock, uBlock i AdGuard. To sposób oceniania i kategoryzacji rek
 - płatne prenumeraty
 - sklepy własne
 ##
-**Polska lista elementów subsydialnych**
+**Polska lista anty-dotacyjna**
 ([Podejrzyj](https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/anti-donate-filters/adblock_anty-dotacje.txt))
 - banery (paypal, payu.., bitcoin i patronite)
 - banery charytatywne
