@@ -30,7 +30,7 @@ Polska lista AdBlock, uBlock i AdGuard. To sposób oceniania i kategoryzacji rek
 ([Podejrzyj](https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/adblock_social_filters/adblock_social_list.txt))
 - widżety społecznościowe
 ##
-**Polska lista elementów śledzących**
+**Polska lista łakomczuszek**
 ([Podejrzyj](https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/cookies_filters/adblock_cookies.txt))
 - komunikaty o ciasteczkach
 ##
