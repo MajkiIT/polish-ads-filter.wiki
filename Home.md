@@ -2,6 +2,10 @@
 
 ---
 
+Info
+
+* [Zasady oceniania reklam](https://github.com/MajkiIT/polish-ads-filter/wiki/Zasady-oceniania-reklam)
+
 Podstawowe
 
 <ul>
