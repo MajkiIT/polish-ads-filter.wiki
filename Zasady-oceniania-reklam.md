@@ -25,7 +25,7 @@ Polska lista AdBlock, uBlock i AdGuard. To sposób oceniania i kategoryzacji rek
 ##
 **Polska lista elementów śledzących**
 ([Podejrzyj](https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/cookies_filters/adblock_cookies.txt))
-- ciasteczka
+- komunikaty o ciasteczkach
 ##
 **Polska lista elementów wewnętrznych**
 ([Podejrzyj](https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/inside-filters/adblock_wewnetrzne.txt))
@@ -44,7 +44,7 @@ Polska lista AdBlock, uBlock i AdGuard. To sposób oceniania i kategoryzacji rek
 - ruchome karty następna strona
 - ruchome topki
 ##
-**Polska lista elementów podejrzanych**
+**KAD - Przekety**
 ([Podejrzyj](https://raw.githubusercontent.com/azet12/PopupBlocker/master/PPB.txt))
 - przekręty sms
 - oszustwa
