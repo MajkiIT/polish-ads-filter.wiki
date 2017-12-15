@@ -24,7 +24,7 @@ Polska lista AdBlock, uBlock i AdGuard. To sposób oceniania i kategoryzacji rek
 **Polska lista elementów irytujących**
 ([Podejrzyj](https://raw.githubusercontent.com/azet12/PopupBlocker/master/PPB.txt))
 - wyskakujące okienka
-- Irytujące banery
+- irytujące banery
 ##
 **Polska lista elementów społecznościowych**
 ([Podejrzyj](https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/adblock_social_filters/adblock_social_list.txt))
