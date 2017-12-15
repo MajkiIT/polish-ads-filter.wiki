@@ -50,7 +50,7 @@ Polska lista AdBlock, uBlock i AdGuard. To sposób oceniania i kategoryzacji rek
 - ruchome karty następna strona
 - ruchome topki
 ##
-**KAD - Przekety**
+**KAD - Przekręty**
 ([Podejrzyj](https://raw.githubusercontent.com/azet12/PopupBlocker/master/PPB.txt))
 - przekręty sms
 - oszustwa
