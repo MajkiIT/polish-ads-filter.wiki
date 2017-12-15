@@ -6,7 +6,7 @@
 
 <ul>
 
-*Oficjalna Polska Lista Adblock, uBlock i AdGuard* 
+**Oficjalna Polska Lista Adblock, uBlock i AdGuard**
 ([Podejrzyj](https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/polish-adblock-filters/adblock.txt))
 - reklamy zwykłe
 - reklamy multimedialne
