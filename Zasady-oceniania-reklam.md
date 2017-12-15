@@ -1,5 +1,7 @@
 ## Wprowadzenie
 
+Polska lista AdBlock, uBlock i AdGuard. To sposób oceniania i kategoryzacji reklam wg. list. Nie jesteśmy w stanie przewidzieć w jaki sposób programy blokujące reklamy zareagują naszą listę. Ale możemy aktywnie odwpoaidać na wasze wszystkie pytania, o [tutaj](https://github.com/MajkiIT/polish-ads-filter/issues).
+
 ---
 
 ### Przydzielanie reklam do list
