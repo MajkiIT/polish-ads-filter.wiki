@@ -4,6 +4,12 @@ Polska lista AdBlock, uBlock i AdGuard. To sposób oceniania i kategoryzacji rek
 
 ---
 
+## Założenia
+- wolność wyboru, każdy ma prawo wybrać z której listy chce korzystać
+- unikamy dodawania do listy wartościowych ( merytorycznie ) rzeczy
+- unikamy konfliktu z prawem
+- nie afirmujemy linków
+
 ### Przydzielanie reklam do list
 
 <ul>
