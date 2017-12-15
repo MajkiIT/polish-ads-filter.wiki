@@ -38,9 +38,9 @@
 - inne formy nakłaniania do wsparcia
 ##
 **Polska lista elementów mobilnych**
-- suwające nagłówki
-- suwające karty następna strona
-- swuające topki
+- ruchome nagłówki
+- ruchome karty następna strona
+- ruchome topki
 ##
 **Polska lista elementów podejrzanych**
 ([Podejrzyj](https://raw.githubusercontent.com/azet12/PopupBlocker/master/PPB.txt))
