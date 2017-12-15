@@ -16,7 +16,7 @@ Polska lista AdBlock, uBlock i AdGuard. To sposób oceniania i kategoryzacji ele
 
 **Oficjalna Polska Lista Adblock, uBlock i AdGuard**
 ([Podejrzyj](https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/polish-adblock-filters/adblock.txt))
-- reklamy push
+- push
 - reklamy zwykłe
 - reklamy multimedialne
 - irytujące linki afiliacyjne
