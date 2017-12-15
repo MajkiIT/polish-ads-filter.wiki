@@ -39,7 +39,7 @@ Polska lista AdBlock, uBlock i AdGuard. To sposób oceniania i kategoryzacji rek
 - banery charytatywne
 - inne formy nakłaniania do wsparcia
 ##
-**Polska lista elementów mobilnych**
+**Polska lista elementów ruchomych**
 - ruchome nagłówki
 - ruchome karty następna strona
 - ruchome topki
