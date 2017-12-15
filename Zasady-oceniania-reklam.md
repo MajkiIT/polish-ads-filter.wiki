@@ -14,7 +14,7 @@
 ##
 **Polska lista elementów irytujących**
 ([Podejrzyj](https://raw.githubusercontent.com/azet12/PopupBlocker/master/PPB.txt))
-- Wyskakujące okienka
+- wyskakujące okienka
 - Irytujące banery
 ##
 **Polska lista elementów społecznościowych**
