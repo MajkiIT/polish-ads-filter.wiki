@@ -9,7 +9,7 @@ Polska lista AdBlock, uBlock i AdGuard. To sposób oceniania i kategoryzacji rek
 - unikamy dodawania do listy wartościowych ( merytorycznie ) rzeczy
 - unikamy konfliktu z prawem
 - nie afirmujemy linków
-
+##
 ### Przydzielanie reklam do list
 
 <ul>
