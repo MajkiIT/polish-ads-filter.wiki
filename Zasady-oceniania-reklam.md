@@ -2,7 +2,7 @@
 
 ---
 
-### Kategoryzacja list
+### Przydzielanie reklam do list
 
 <ul>
 
