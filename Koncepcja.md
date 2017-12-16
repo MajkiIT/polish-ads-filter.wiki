@@ -1,7 +1,7 @@
 ## Wprowadzenie
 
 <!--
-Polska lista AdBlock, uBlock i AdGuard. To sposób oceniania i kategoryzacji elementów wg. list. Nie jesteśmy w stanie przewidzieć w jaki sposób programy blokujące reklamy zareagują na naszą listę. Ale możemy aktywnie reagować na wszystkie wasze pytania, o [tutaj](https://github.com/MajkiIT/polish-ads-filter/issues).
+Polskie filtry do AdBlocka, uBlocka i AdGuarda. To sposób oceniania i kategoryzacji elementów wg. list. Nie jesteśmy w stanie przewidzieć w jaki sposób programy blokujące reklamy zareagują na naszą listę. Ale możemy aktywnie reagować na wszystkie wasze pytania, o [tutaj](https://github.com/MajkiIT/polish-ads-filter/issues).
 -->
 
 ---
@@ -20,9 +20,9 @@ Polska lista AdBlock, uBlock i AdGuard. To sposób oceniania i kategoryzacji ele
 
 <ul>
 
-**Oficjalne Polskie filtry Adblock, uBlock i AdGuard**
+**Oficjalne Polskie filtry do Adblocka, uBlocka i AdGuarda**
 ([Podejrzyj](https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/polish-adblock-filters/adblock.txt))
-- push
+- powiadomienia typu webpush
 - reklamy zwykłe
 - reklamy multimedialne
 - irytujące linki afiliacyjne
@@ -38,7 +38,7 @@ Polska lista AdBlock, uBlock i AdGuard. To sposób oceniania i kategoryzacji ele
 ##
 **Polskie filtry ciasteczkożerca**
 ([Podejrzyj](https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/cookies_filters/adblock_cookies.txt))
-- komunikaty o ciasteczkach
+- komunikaty dot. ciasteczek i polityki prywatności
 ##
 **Polskie filtry elementów wewnętrznych**
 ([Podejrzyj](https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/inside-filters/adblock_wewnetrzne.txt))
