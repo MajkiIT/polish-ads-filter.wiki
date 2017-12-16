@@ -4,7 +4,7 @@
 
 Informacje
 
-* [Zasady oceniania elementów](https://github.com/MajkiIT/polish-ads-filter/wiki/Zasady-oceniania-element%C3%B3w)
+* [Koncepcja](https://github.com/MajkiIT/polish-ads-filter/wiki/Koncepcja)
 
 Podstawowe
 
