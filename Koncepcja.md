@@ -20,7 +20,7 @@ Polskie filtry do AdBlocka, uBlocka i AdGuarda. To sposób oceniania i kategoryz
 
 <ul>
 
-**Oficjalne Polskie filtry do Adblocka, uBlocka i AdGuarda**
+**Oficjalne polskie filtry do Adblocka, uBlocka i AdGuarda**
 ([Podejrzyj](https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/polish-adblock-filters/adblock.txt))
 - powiadomienia typu webpush
 - reklamy zwykłe
