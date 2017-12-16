@@ -58,7 +58,7 @@ Polskie filtry do AdBlocka, uBlocka i AdGuarda. To sposób oceniania i kategoryz
 - ruchome topki
 ##
 **KAD - Przekręty**
-([Podejrzyj](https://raw.githubusercontent.com/azet12/PopupBlocker/master/PPB.txt))
+([Podejrzyj](https://raw.githubusercontent.com/azet12/KAD/master/KAD.txt))
 - przekręty sms
 - oszustwa
 
