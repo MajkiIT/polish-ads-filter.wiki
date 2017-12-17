@@ -4,7 +4,11 @@
 
 Informacje
 
+<ul>
+
 * [Koncepcja](https://github.com/MajkiIT/polish-ads-filter/wiki/Koncepcja)
+
+</ul>
 
 Podstawowe
 
@@ -33,4 +37,4 @@ Zaawansowane
 
 ---
 
-[Potrzebujesz dowiedzieć się czegoś więcej? Skontaktuj się z nami przez komunikator Discord](http://ds.certyficate.it)
+[**Potrzebujesz dowiedzieć się czegoś więcej? Skontaktuj się z nami przez komunikator Discord**](http://ds.certyficate.it)
