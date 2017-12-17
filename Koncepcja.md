@@ -1,7 +1,7 @@
 ## Wprowadzenie
 
 <!--
-Polskie filtry do AdBlocka, uBlocka i AdGuarda. To sposób oceniania i kategoryzacji elementów wg. list. Nie jesteśmy w stanie przewidzieć w jaki sposób programy blokujące reklamy zareagują na naszą listę. Ale możemy aktywnie reagować na wszystkie wasze pytania, o [tutaj](https://github.com/MajkiIT/polish-ads-filter/issues).
+Polska lista do AdBlocka, uBlocka i AdGuarda. To sposób oceniania i kategoryzacji elementów wg. list. Nie jesteśmy w stanie przewidzieć w jaki sposób programy blokujące reklamy zareagują na naszą listę. Ale możemy aktywnie reagować na wszystkie wasze pytania, o [tutaj](https://github.com/MajkiIT/polish-ads-filter/issues).
 -->
 
 ---
@@ -32,27 +32,27 @@ Polskie filtry do AdBlocka, uBlocka i AdGuarda. To sposób oceniania i kategoryz
 - wyskakujące okienka
 - irytujące banery
 ##
-**Polskie filtry elementów społecznościowych**
+**Polskie filtry społecznościowe**
 ([Podejrzyj](https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/adblock_social_filters/adblock_social_list.txt))
 - widżety społecznościowe
 ##
-**Polskie filtry ciasteczkożerca**
+**Polskie filtry cookie**
 ([Podejrzyj](https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/cookies_filters/adblock_cookies.txt))
 - komunikaty dot. ciasteczek i polityki prywatności
 ##
-**Polskie filtry elementów wewnętrznych**
+**Polska lista - elementy wewnętrzne**
 ([Podejrzyj](https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/inside-filters/adblock_wewnetrzne.txt))
 - reklamy wewnętrzne
 - płatne prenumeraty
 - sklepy własne
 ##
-**Polskie filtry anty-dotacyjne**
+**Polska lista - anty-dotacje**
 ([Podejrzyj](https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/anti-donate-filters/adblock_anty-dotacje.txt))
 - banery (paypal, payu.., bitcoin i patronite)
 - banery charytatywne
 - inne formy nakłaniania do wsparcia
 ##
-**Polskie filtry elementów ruchomych**
+**Polska lista - ruchome elementy**
 - ruchome nagłówki
 - ruchome karty następna strona
 - ruchome topki
@@ -66,9 +66,9 @@ Polskie filtry do AdBlocka, uBlocka i AdGuarda. To sposób oceniania i kategoryz
 
 ---
 
-### Sposób oceniania reklam
+### Sposób oceniania elementów
 
 
 ---
 
-### Akceptowane reklamy
+### Akceptowane elementy
