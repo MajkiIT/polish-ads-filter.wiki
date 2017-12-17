@@ -1,4 +1,4 @@
-**Witaj na wiki Oficjalnych polskich list - Adblock, uBlock i AdGuard!**
+**Witaj na wiki Oficjalnych polskich filtrów dla programów Adblock, uBlock i AdGuard!**
 
 ---
 
