@@ -15,7 +15,7 @@ Polska lista AdBlock, uBlock i AdGuard. To sposób oceniania i kategoryzacji ele
 - nie afirmujemy linków
 -->
 
-##
+
 ### Przydzielanie elementów do list
 
 <ul>
