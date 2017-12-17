@@ -66,5 +66,9 @@ Polskie filtry do AdBlocka, uBlocka i AdGuarda. To sposób oceniania i kategoryz
 
 ---
 
-### Akceptowane reklamy
+### Sposób oceniania reklam
 
+
+---
+
+### Akceptowane reklamy
