@@ -1,7 +1,7 @@
 ## Wprowadzenie
 
 <!--
-Polska lista do AdBlocka, uBlocka i AdGuarda. To sposób oceniania i kategoryzacji elementów wg. list. Nie jesteśmy w stanie przewidzieć w jaki sposób programy blokujące reklamy zareagują na naszą listę. Ale możemy aktywnie reagować na wszystkie wasze pytania, o [tutaj](https://github.com/MajkiIT/polish-ads-filter/issues).
+Polska lista AdBlock, uBlock i AdGuard. To sposób oceniania i kategoryzacji elementów wg. list. Nie jesteśmy w stanie przewidzieć w jaki sposób programy blokujące reklamy zareagują na naszą listę. Ale możemy aktywnie reagować na wszystkie wasze pytania, o [tutaj](https://github.com/MajkiIT/polish-ads-filter/issues).
 -->
 
 ---
