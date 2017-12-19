@@ -13,10 +13,10 @@ Polskie filtry dla programów AdBlock, uBlock i AdGuard. To sposób oceniania i 
 - staramy się zapewnić jak największą integralność z pierwotną treścią stron które obejmuje nasz filtr
 - nie afirmujemy linków
 - wszelkie środki z dotacji przeznaczamy na dalszy rozwój filtrów ( opłacenie programistów, koszty utrzymania serwera, konkursy, nagrody i na firmową kawę dla @teamu_adblockpolska )
-`https://patronite.pl/polskiefiltry`
+[[odnośnik](https://patronite.pl/polskiefiltry)]
 - jesteśmy niezależni, nie sprzedajemy pozycji na wh i nie damy się zastraszyć ( jest to prawdopodobny powód nie dodania nas do adp )
-- staramy się zapewnić możliwie jak najszybsze wsparcie, dlatego stworzyliśmy kanał discord `https://discord.me/polskiefiltry`
-- nim coś zrobimy poddajmy to głosowaniu społeczności by podjąć jak najwłaściwszą decyzje i nie urazić przy tym nikogo
+- staramy się zapewnić możliwie jak najszybsze wsparcie, dlatego stworzyliśmy kanał discord [[odnośnik](https://discord.me/polskiefiltry)]
+- nim coś zrobimy poddajmy to głosowaniu społeczności by podjąć jak najwłaściwszą decyzje i nie dyskryminować przy tym nikogo [[odnośnik](https://fb.com/CertyficateIT/)]
 
 ### Przydzielanie elementów do list
 
