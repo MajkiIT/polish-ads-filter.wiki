@@ -6,7 +6,7 @@ Informacje
 
 <ul>
 
-* [Koncepcja](https://github.com/MajkiIT/polish-ads-filter/wiki/Koncepcja)
+* [Ogólna Koncepcja](https://github.com/MajkiIT/polish-ads-filter/wiki/Og%C3%B3lna-Koncepcja)
 
 </ul>
 
