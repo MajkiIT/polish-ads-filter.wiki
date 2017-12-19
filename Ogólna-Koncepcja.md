@@ -8,7 +8,7 @@ Polskie filtry dla programów AdBlock, uBlock i AdGuard. To sposób oceniania i 
 
 - wolność wyboru, każdy powinien móc wybrać co chce blokować
 - unikamy dodawania do filtrów treści przydatnych z punktu widzenia użytkownika
-- działamy zgodnie z prawem
+- działamy z poszanowaniem prawem
 - staramy się zachować jak największą funkcjonalności stron które obejmuje nasz filtr
 - staramy się zapewnić jak największą integralność z pierwotną treścią stron które obejmuje nasz filtr
 - nie afirmujemy linków
@@ -41,19 +41,19 @@ Polskie filtry dla programów AdBlock, uBlock i AdGuard. To sposób oceniania i 
 ([Podejrzyj](https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/cookies_filters/adblock_cookies.txt))
 - komunikaty dot. ciasteczek i polityki prywatności
 ##
-**Polska lista - elementy wewnętrzne**
+**Polskie filtry - elementy wewnętrzne**
 ([Podejrzyj](https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/inside-filters/adblock_wewnetrzne.txt))
 - reklamy wewnętrzne
 - płatne prenumeraty
 - sklepy własne
 ##
-**Polska lista - anty-dotacje**
+**Polskie filtry - anty-dotacje**
 ([Podejrzyj](https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/anti-donate-filters/adblock_anty-dotacje.txt))
 - banery (paypal, payu.., bitcoin i patronite)
 - banery charytatywne
 - inne formy nakłaniania do wsparcia
 ##
-**Polska lista - ruchome elementy**
+**Polska filtry - ruchome elementy**
 - ruchome nagłówki
 - ruchome karty następna strona
 - ruchome topki
