@@ -16,7 +16,7 @@ Polskie filtry dla programów AdBlock, uBlock i AdGuard. To sposób oceniania i 
 `https://patronite.pl/polskiefiltry`
 - jesteśmy niezależni, nie sprzedajemy pozycji na wh i nie damy się zastraszyć ( jest to prawdopodobny powód nie dodania nas do adp )
 - staramy się zapewnić możliwie jak najszybsze wsparcie, dlatego stworzyliśmy kanał discord `https://discord.me/polskiefiltry`
-
+- nim coś zrobimy poddajmy to głosowaniu społeczności by podjąć jak najwłaściwszą decyzje i nie urazić nikogo
 
 ### Przydzielanie elementów do list
 
