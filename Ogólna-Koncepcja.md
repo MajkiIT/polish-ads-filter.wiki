@@ -1,6 +1,6 @@
 ## Wprowadzenie
 
-Polskie filtry dla programów AdBlock, uBlock i AdGuard. To sposób oceniania i kategoryzacji elementów wg. list. Nie jesteśmy w stanie przewidzieć w jaki sposób programy blokujące reklamy zareagują na naszą listę. Ale możemy aktywnie reagować na wszystkie wasze pytania, o [tutaj](https://github.com/MajkiIT/polish-ads-filter/issues).
+Polskie filtry dla AdBlocka, uBlocka i AdGuarda. To sposób oceniania i kategoryzacji elementów wg. list. Nie jesteśmy w stanie przewidzieć w jaki sposób programy blokujące reklamy zareagują na naszą listę. Ale możemy aktywnie reagować na wszystkie wasze pytania, o [tutaj](https://github.com/MajkiIT/polish-ads-filter/issues).
 
 ---
 
@@ -10,7 +10,7 @@ Polskie filtry dla programów AdBlock, uBlock i AdGuard. To sposób oceniania i 
 - unikamy dodawania do filtrów treści przydatnych z punktu widzenia użytkownika
 - działamy z poszanowaniem prawem
 - staramy się zachować jak największą funkcjonalność stron które obejmuje nasz filtr
-- staramy się zapewnić jak największą integralność z pierwotną treścią stron które obejmuje nasz filtr
+- staramy się zapewnić jak największą zgodność z pierwotną treścią stron które obejmuje nasz filtr
 - wszelkie środki z dotacji przeznaczamy na dalszy [rozwój filtrów](https://patronite.pl/polskiefiltry) ( opłacenie programistów, koszty utrzymania serwera, konkursy, nagrody i na firmową kawę dla @teamu_adblockpolska )
 - jesteśmy niezależni, nie sprzedajemy pozycji na wh i nie damy się zastraszyć ( jest to prawdopodobny powód nie dodania nas do abp )
 - staramy się zapewnić możliwie jak najszybsze wsparcie, dlatego stworzyliśmy [kanał discord](https://discord.me/polskiefiltry)
