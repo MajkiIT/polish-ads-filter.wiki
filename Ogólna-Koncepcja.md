@@ -6,7 +6,7 @@ Polskie filtry dla Adblocka, uBlocka i AdGuarda. To sposób oceniania i kategory
 
 ## Ogólne Założenia
 
-- wolność wyboru, każdy powinien móc wybrać co chce blokować
+- wolność wyboru, każdy powinien móc wybrać co chce filtrować
 - unikamy dodawania do filtrów treści przydatnych z punktu widzenia użytkownika
 - działamy z poszanowaniem prawem
 - staramy się zachować jak największą funkcjonalność stron które obejmuje nasz filtr
