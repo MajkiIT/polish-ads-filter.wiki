@@ -36,3 +36,4 @@ KAD - Przekręty | przekręty sms, oszustwa | ([Klik](https://raw.githubusercont
 ---
 
 ### Akceptowane elementy
+https://github.com/MajkiIT/polish-ads-filter/issues/5206
