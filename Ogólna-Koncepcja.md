@@ -18,51 +18,15 @@ Polskie filtry dla Adblocka, uBlocka i AdGuarda. To sposób oceniania i kategory
 
 ### Przydzielanie elementów do list
 
-<ul>
-
-**Oficjalne polskie filtry do Adblocka, uBlocka i AdGuarda**
-([Podejrzyj](https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/polish-adblock-filters/adblock.txt))
-- reklamy zwykłe
-- reklamy multimedialne
-- irytujące linki afiliacyjne
-##
-**Polskie filtry elementów irytujących**
-([Podejrzyj](https://raw.githubusercontent.com/azet12/PopupBlocker/master/PPB.txt))
-- wyskakujące okienka
-- irytujące banery
-- powiadomienia typu webpush
-##
-**Polskie filtry społecznościowe**
-([Podejrzyj](https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/adblock_social_filters/adblock_social_list.txt))
-- widżety społecznościowe
-##
-**Polskie filtry cookie**
-([Podejrzyj](https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/cookies_filters/adblock_cookies.txt))
-- komunikaty dot. ciasteczek i polityki prywatności
-##
-**Polskie filtry - elementy wewnętrzne**
-([Podejrzyj](https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/inside-filters/adblock_wewnetrzne.txt))
-- reklamy wewnętrzne
-- płatne prenumeraty
-- sklepy własne
-##
-**Polskie filtry - anty-dotacje**
-([Podejrzyj](https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/anti-donate-filters/adblock_anty-dotacje.txt))
-- banery (paypal, payu.., bitcoin i patronite)
-- banery charytatywne
-- inne formy nakłaniania do wsparcia
-##
-**Polska filtry - ruchome elementy**
-- ruchome nagłówki
-- ruchome karty następna strona
-- ruchome topki
-##
-**KAD - Przekręty**
-([Podejrzyj](https://raw.githubusercontent.com/azet12/KAD/master/KAD.txt))
-- przekręty sms
-- oszustwa
-
-</ul>
+**LISTA** | **ELEMENTY** | **LINK** | **WYMAGANIA**
+---   |---       |---        |---
+Oficjalne polskie filtry do Adblocka, uBlocka i AdGuarda | reklamy zwykłe, reklamy multimedialne, irytujące linki afiliacyjne | ([Klik](https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/polish-adblock-filters/adblock.txt)) | EasyList
+Polskie filtry elementów irytujących | wyskakujące okienka, irytujące banery, powiadomienia typu webpush | ([Klik](https://raw.githubusercontent.com/azet12/PopupBlocker/master/PPB.txt)) | EasyList + Polskie filtry
+Polskie filtry społecznościowe | widżety społecznościowe | ([Klik](https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/adblock_social_filters/adblock_social_list.txt)) | EasyList + Polskie filtry
+Polskie filtry cookie | komunikaty dot. ciasteczek, polityki prywatności | ([Klik](https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/cookies_filters/adblock_cookies.txt)) | EasyList + Polskie filtry
+Polskie filtry wewnętrzne | reklamy wewnętrzne, płatne prenumeraty, sklepy własne | ([Klik](https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/inside-filters/adblock_wewnetrzne.txt)) | EasyList + Polskie filtry
+Polskie filtry anty-dotacyjne | banery (paypal, payu.., bitcoin i patronite), banery charytatywne, inne formy nakłaniania do wsparcia | ([Podejrzyj](https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/anti-donate-filters/adblock_anty-dotacje.txt)) | EasyList + Polskie filtry
+KAD - Przekręty | przekręty sms, oszustwa | ([Podejrzyj](https://raw.githubusercontent.com/azet12/KAD/master/KAD.txt)) |---
 
 ---
 
