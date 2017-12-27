@@ -1,8 +1,8 @@
 ## **I. FIREFOX**
 
-1. Zainstaluj **Nano defender** z [**addons.mozilla.org**/pl/firefox/addon/chrome-store-foxified/](https://addons.mozilla.org/pl/firefox/addon/real-nano-defender/ "https://addons.mozilla.org/pl/firefox/addon/real-nano-defender/") i uruchom ponownie Firefoksa.
+1. Zainstaluj **Nano defender** z [**addons.mozilla.org**/pl/firefox/addon/real-nano-defender/](https://addons.mozilla.org/pl/firefox/addon/real-nano-defender/ "https://addons.mozilla.org/pl/firefox/addon/real-nano-defender/") i uruchom ponownie Firefoksa.
 
-2. Wejdź na [**chrome.google.com/webstore**/detail/nano-defender/ggolfgbegefeeoocgjbmkembbncoadlb](https://chrome.google.com/webstore/detail/nano-defender/ggolfgbegefeeoocgjbmkembbncoadlb "https://chrome.google.com/webstore/detail/nano-defender/ggolfgbegefeeoocgjbmkembbncoadlb") i kliknij `add to Firefox`, a następnie `save unsigned addon to file`.
+2. Jeśli używasz [Nano Adblocker](https://addons.mozilla.org/pl/firefox/addon/real-nano-adblocker/ "https://addons.mozilla.org/pl/firefox/addon/real-nano-adblocker/") listy powinny się automatycznie po chwili aktywować.
 
 3. Jeśli używasz uBlock Origin wykonaj dodatkowe kroki:
 
@@ -12,7 +12,7 @@
       [`https://raw.githubusercontent.com/jspenguin2017/uBlockProtector/master/uBlockProtectorList.txt
       `](https://raw.githubusercontent.com/jspenguin2017/uBlockProtector/master/uBlockProtectorList.txt)
 
-   - sprawdź czy masz aktywną opcje **Jestem zaawansowanym użytkownikiem** w zakładce **Ustawienia**. Następnie otwórz ustawienia tej opcji i zmień "unset" dla wpisu "userResourcesLocation" na `https://raw.githubusercontent.com/NanoAdblocker/NanoFilters/master/NanoFilters/NanoResources.txt`
+   - sprawdź czy masz aktywną opcje **Jestem zaawansowanym użytkownikiem** w zakładce **Ustawienia**. Następnie otwórz ustawienia tej opcji i zmień wartość "`unset`" dla wpisu "`userResourcesLocation`" na: `https://raw.githubusercontent.com/NanoAdblocker/NanoFilters/master/NanoFilters/NanoResources.txt`
 
       **jeśli już wykorzystujesz opcje User Resources musisz zmienić uBlock Origin na na Nano Adblocker lub ręcznie połączyć z uBlock Origin**
 
