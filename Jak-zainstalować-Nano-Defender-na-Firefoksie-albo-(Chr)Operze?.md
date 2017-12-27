@@ -14,7 +14,7 @@
 
    - sprawdź czy masz aktywną opcje **Jestem zaawansowanym użytkownikiem** w zakładce **Ustawienia**. Następnie otwórz ustawienia tej opcji i zmień wartość "`unset`" dla wpisu "`userResourcesLocation`" na: `https://raw.githubusercontent.com/NanoAdblocker/NanoFilters/master/NanoFilters/NanoResources.txt`
 
-      **jeśli już wykorzystujesz opcje User Resources musisz zmienić uBlock Origin na na Nano Adblocker lub ręcznie połączyć z uBlock Origin**
+      **jeśli już wykorzystujesz opcje User Resources musisz zmienić uBlock Origin na Nano Adblocker lub ręcznie połączyć (scalić) z uBlock Origin**
 
    - dodaj listę filtrów **Nano filters** (bazowy):
       [`https://raw.githubusercontent.com/NanoAdblocker/NanoFilters/master/NanoFilters/NanoBase.txt`](https://raw.githubusercontent.com/NanoAdblocker/NanoFilters/master/NanoFilters/NanoBase.txt)
