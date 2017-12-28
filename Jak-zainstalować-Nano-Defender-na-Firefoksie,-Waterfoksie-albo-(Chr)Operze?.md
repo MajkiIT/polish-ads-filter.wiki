@@ -43,8 +43,7 @@
 
       > Uwaga: Nano Defender miał wbudowaną pewną logikę Pomijania odliczania czasu, ale teraz to jest obsługiwane przez Nano Adblocker, możesz ręcznie zainstalować tą funkcjonalność do uBlocka Origin jeśli chcesz.
      </details></ol>
-     
-
+4. Ciesz się z działającego **Nano Defendera**!     
 
 
 ## **II. WATERFOX**
@@ -110,6 +109,7 @@
 > - Firefox will inject content script to all opened tabs when the extension starts, this can cause it to malfunction, and could, in some case, allow unwanted code execution.
 > - `a.inject` and `a.injectWithRuntime`, as well as every function that depends on them, will trip on Firefox CSP. The standard says extensions are excluded from CSP, so this is a bug in Firefox, but they seems to be not fixing it. 
 > - Firefox does not allow redirecting to data URL for XMLHttpRequest, which breaks some of author's solutions.
+
 
 ## III. <sub><sup>(CHR)</sup></sub>OPERA
 (wersja wideo - [www.youtube.com/watch?v=R5iB1-6B1A0](https://www.youtube.com/watch?v=R5iB1-6B1A0 "https://www.youtube.com/watch?v=R5iB1-6B1A0"))
