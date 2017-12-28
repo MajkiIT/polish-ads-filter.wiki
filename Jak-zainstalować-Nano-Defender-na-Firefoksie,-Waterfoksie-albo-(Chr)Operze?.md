@@ -93,11 +93,11 @@
 
 ***
 
-- Dzięki niemu filmik odpala się na ➡️ [**https://wiadomosci.wp.pl/piekarz-bedzie-mogl-odmowic-sprzedania-chleba-pomysl-ziobry-moze-doprowadzic-do-absurdu-6203198272993409a](https://wiadomosci.wp.pl/piekarz-bedzie-mogl-odmowic-sprzedania-chleba-pomysl-ziobry-moze-doprowadzic-do-absurdu-6203198272993409a "https://wiadomosci.wp.pl/piekarz-bedzie-mogl-odmowic-sprzedania-chleba-pomysl-ziobry-moze-doprowadzic-do-absurdu-6203198272993409a"), bez niego w ogóle nie rusza. 
+- Dzięki niemu filmik odpala się na ➡️ [**wiadomosci.wp.pl**/piekarz-bedzie-mogl-odmowic-sprzedania-chleba-pomysl-ziobry-moze-doprowadzic-do-absurdu-6203198272993409a](https://wiadomosci.wp.pl/piekarz-bedzie-mogl-odmowic-sprzedania-chleba-pomysl-ziobry-moze-doprowadzic-do-absurdu-6203198272993409a "https://wiadomosci.wp.pl/piekarz-bedzie-mogl-odmowic-sprzedania-chleba-pomysl-ziobry-moze-doprowadzic-do-absurdu-6203198272993409a"), bez niego w ogóle nie rusza. 
 
 </ul></ul>
 
-**Niestety czynność trzeba powtarzać co wydanie nowej wersji Nano Defender.**  
+
 
 ⚠️ **UWAGA!!!!** ⚠️ Jednakże INSTALACJA, jak i UŻYWANIE Nano Defender na WATERFOKSIE JEST NA WŁASNE RYZYKO, gdyż mimo wszystko mogą wystąpić pewne błędy oraz niechciane wykonania kodu, itd.
 
