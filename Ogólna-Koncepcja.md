@@ -4,15 +4,16 @@ Polskie filtry dla Adblocka, uBlocka i AdGuarda. To sposób oceniania i kategory
 
 ---
 
-## Ogólne Założenia
+## Założenia & Idee
 
-- wolność wyboru, każdy powinien móc wybrać co chce filtrować
-- unikamy dodawania do filtrów treści przydatnych z punktu widzenia użytkownika
-- działamy z poszanowaniem prawem
+- działamy zgodnie z prawem
+- wierzymy w świadomy wybór użytkowników
+- wierzymy że użytkownicy sami potrafią znaleźć pożądane przez nich treści
+- staramy się nie dodawać do filtrów treści pożądanych z punktu widzenia użytkowników
 - staramy się zachować jak największą funkcjonalność stron które obejmuje nasz filtr
 - staramy się zapewnić jak największą zgodność z pierwotną treścią stron które obejmuje nasz filtr
-- wszelkie środki z dotacji przeznaczamy na dalszy [rozwój filtrów](https://patronite.pl/polskiefiltry) ( opłacenie programistów, koszty utrzymania serwera, konkursy, nagrody i na firmową kawę dla @teamu_adblockpolska )
-- jesteśmy niezależni, nie sprzedajemy pozycji na wh i nie damy się zastraszyć ( jest to prawdopodobny powód nie dodania nas do abp )
+- wszelkie środki z dotacji przeznaczamy na dalszy [rozwój filtrów](https://patronite.pl/polskiefiltry) ( opłacenie programistów, koszty utrzymania serwera, konkursy, nagrody i na firmową kawę dla @teamu_adblockpolska by móc zarwać kolejną nockę )
+- niezależność, dodajemy do listy wszystkie pozycje, bez względu na szantaże i wymuszenia
 - staramy się zapewnić możliwie jak najszybsze wsparcie, dlatego stworzyliśmy [kanał discord](https://discord.me/polskiefiltry)
 - nim coś zrobimy poddajmy to [głosowaniu społeczności](https://fb.com/CertyficateIT/) by podjąć jak najwłaściwszą decyzje i nie dyskryminować przy tym nikogo
 
