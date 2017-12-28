@@ -93,12 +93,7 @@
 
 ***
 
-- Dzięki niemu filmik odpala się na ➡️ [**wiadomosci.wp.pl**/tvp-info-przekracza-kolejne-granice-zobaczcie-jak-nazwali-kontrmanifestantow-6142973419370113a](https://wiadomosci.wp.pl/tvp-info-przekracza-kolejne-granice-zobaczcie-jak-nazwali-kontrmanifestantow-6142973419370113a "https://wiadomosci.wp.pl/tvp-info-przekracza-kolejne-granice-zobaczcie-jak-nazwali-kontrmanifestantow-6142973419370113a"), bez niego w ogóle nie rusza. 
-
-
-- Ta strona ➡️ [**blockadblock.com**](https://blockadblock.com/ "https://blockadblock.com/"), również działa prawidłowo, nie wykrywa uBlocka.
-
-- Tutaj też nie wykrywa uBlocka ➡️ [**zrabatowani.pl**](https://zrabatowani.pl "https://zrabatowani.pl").
+- Dzięki niemu filmik odpala się na ➡️ [**https://wiadomosci.wp.pl/piekarz-bedzie-mogl-odmowic-sprzedania-chleba-pomysl-ziobry-moze-doprowadzic-do-absurdu-6203198272993409a](https://wiadomosci.wp.pl/piekarz-bedzie-mogl-odmowic-sprzedania-chleba-pomysl-ziobry-moze-doprowadzic-do-absurdu-6203198272993409a "https://wiadomosci.wp.pl/piekarz-bedzie-mogl-odmowic-sprzedania-chleba-pomysl-ziobry-moze-doprowadzic-do-absurdu-6203198272993409a"), bez niego w ogóle nie rusza. 
 
 </ul></ul>
 
