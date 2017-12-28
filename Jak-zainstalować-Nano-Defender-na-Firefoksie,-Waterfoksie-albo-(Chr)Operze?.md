@@ -1,7 +1,7 @@
 ## Spis treści
 
 <ol type="I"> 
-<li><p><a href="#i-firefox">FIREFOX QUANTUM (57+)</a></p></li>
+<li><p><a href="#i-firefox-quantum-57">FIREFOX QUANTUM (57+)</a></p></li>
 <li><p><a href="#ii-waterfox">WATERFOX</a></p></li>
 <li><p><a href="#iii-chropera"><sub><sup>(CHR)</sup></sub>OPERA</a></p></li>
 </ol>
