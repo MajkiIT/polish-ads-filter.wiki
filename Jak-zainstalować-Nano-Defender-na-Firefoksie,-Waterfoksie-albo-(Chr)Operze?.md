@@ -1,7 +1,7 @@
 ## Spis treści
 
 <ol type="I"> 
-<li><p><a href="#i-firefox">FIREFOX</a></p></li>
+<li><p><a href="#i-firefox">FIREFOX QUANTUM (57+)</a></p></li>
 <li><p><a href="#ii-waterfox">WATERFOX</a></p></li>
 <li><p><a href="#iii-chropera"><sub><sup>(CHR)</sup></sub>OPERA</a></p></li>
 </ol>
@@ -9,7 +9,7 @@
 
 
 
-## **I. FIREFOX**
+## **I. FIREFOX QUANTUM (57+)**
 
 1. Zainstaluj [**Nano defender**](https://addons.mozilla.org/pl/firefox/addon/real-nano-defender/ "https://addons.mozilla.org/pl/firefox/addon/real-nano-defender/") i uruchom ponownie Firefoksa.
 
@@ -43,6 +43,7 @@
 
       > Uwaga: Nano Defender miał wbudowaną pewną logikę Pomijania odliczania czasu, ale teraz to jest obsługiwane przez Nano Adblocker, możesz ręcznie zainstalować tą funkcjonalność do uBlocka Origin jeśli chcesz.
      </details></ol>
+
 4. Ciesz się z działającego **Nano Defendera**!     
 
 
