@@ -128,7 +128,7 @@
 
 3. Wejdź na `opera://extensions`, a następnie kliknij zainstaluj przy **Nano Defender**, potwierdź jeszcze raz naciskając zainstaluj.
 
-4. Jeśli używasz [Nano Adblockera](https://chrome.google.com/webstore/detail/nano-adblocker/gabbbocakeomblphkmmnoamkioajlkfo "https://chrome.google.com/webstore/detail/nano-adblocker/gabbbocakeomblphkmmnoamkioajlkfo") lista **Nano Defender Integration** powinna się automatycznie po chwili aktywować - opcjonalnie sprawdź  i aktywuj..
+4. Jeśli używasz [Nano Adblockera](https://chrome.google.com/webstore/detail/nano-adblocker/gabbbocakeomblphkmmnoamkioajlkfo "https://chrome.google.com/webstore/detail/nano-adblocker/gabbbocakeomblphkmmnoamkioajlkfo") lista **Nano Defender Integration** powinna się automatycznie po chwili aktywować - opcjonalnie sprawdź  i aktywuj.
 
 5. Jeśli używasz uBlocka Origin wykonaj dodatkowe kroki:
 
@@ -161,7 +161,7 @@
 
 6. Ciesz się z działającego **Nano Defendera**!
 
-<details><summary>Alternatywna metoda z użyciem <code>Download Chrome Extension</code>:</summary><br>
+<hr><blockquote><details><summary>Alternatywna metoda z użyciem <code>Download Chrome Extension</code>:</summary><br>
 
 1. Zainstaluj [**Download Chrome Extension**](https://addons.opera.com/pl/extensions/details/download-chrome-extension-9/?display=en "https://addons.opera.com/pl/extensions/details/download-chrome-extension-9/?display=en").
 
@@ -202,7 +202,7 @@
 
 6. Ciesz się z działającego **Nano Defendera**!
 
-</details>
+</details></blockquote><hr>
 <br>
 
 
