@@ -106,6 +106,8 @@
 
 - Dzięki niemu filmik odpala się na ➡️ [**wiadomosci.wp.pl**/piekarz-bedzie-mogl-odmowic-sprzedania-chleba-pomysl-ziobry-moze-doprowadzic-do-absurdu-6203198272993409a](https://wiadomosci.wp.pl/piekarz-bedzie-mogl-odmowic-sprzedania-chleba-pomysl-ziobry-moze-doprowadzic-do-absurdu-6203198272993409a "https://wiadomosci.wp.pl/piekarz-bedzie-mogl-odmowic-sprzedania-chleba-pomysl-ziobry-moze-doprowadzic-do-absurdu-6203198272993409a"), bez niego w ogóle nie rusza. 
 
+***
+
 </ul></ul>
 
 
