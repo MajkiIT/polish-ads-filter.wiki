@@ -53,7 +53,17 @@
 
 1. Zainstaluj rozszerzenie [**Disable Add-on Compatibility Checks**](https://addons.mozilla.org/pl/firefox/addon/checkcompatibility/ "https://addons.mozilla.org/pl/firefox/addon/checkcompatibility/"), kliknij **Dodaj do Firefoksa**, a następnie **Dodaj**.
 
-2. Wpisz w pasek adresu `about:config`, a następnie kliknij prawym przyciskiem myszy **Dodaj ustawienie typu -> Łańcuch (string)**, potem wpisz `general.useragent.override.addons.mozilla.org`, kliknij ok, a następnie wpisz `Mozilla/5.0 (Windows NT 10.0; rv:57.0) Gecko/20100101 Firefox/57.0` i kliknij ok.
+2. Wpisz w pasek adresu `about:config`,
+   - następnie kliknij prawym przyciskiem myszy **Dodaj ustawienie typu -> Łańcuch (string)**, potem wpisz:
+      ```
+      general.useragent.override.addons.mozilla.org
+      ```
+
+   - kliknij **ok**, a następnie wpisz:  
+      ```
+      Mozilla/5.0 (Windows NT 10.0; rv:57.0) Gecko/20100101 Firefox/57.0
+      ```  
+      i kliknij **ok**.
 
 3. Zainstaluj [**Nano Defender**](https://addons.mozilla.org/pl/firefox/addon/real-nano-defender/ "https://addons.mozilla.org/pl/firefox/addon/real-nano-defender/"), kliknij **Dodaj do Firefoksa**,  a następnie **Dodaj**.
 
