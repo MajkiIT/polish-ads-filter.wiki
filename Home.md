@@ -10,7 +10,7 @@ Podstawowe
 
 <ul>
 
-* [Dodawanie filtrów w ABP & uBO](https://github.com/MajkiIT/polish-ads-filter/wiki/Dodawanie-filtr%C3%B3w-w-ABP-&-uBO)
+* [Dodawanie i aktualizacja filtrów w Adblock Plus, uBlock Origin lub AdGuard](https://github.com/MajkiIT/polish-ads-filter/wiki/Dodawanie-i-aktualizacja-filtr%C3%B3w-w-Adblock-Plus,-uBlock-Origin-lub-AdGuard)
 
 * [18 sposobów na wyczyszczenie pamięci podręcznej (cache) Twojej przeglądarki internetowej (ang.)](http://www.wikihow.com/Clear-Your-Browser%27s-Cache)
 
