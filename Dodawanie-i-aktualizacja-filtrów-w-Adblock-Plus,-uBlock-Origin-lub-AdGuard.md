@@ -1,4 +1,4 @@
-# **Dodawanie i Aktualizowanie**
+# **Dodawanie i aktualizacja**
 
 ## 1. Automatycznie
 
