@@ -40,9 +40,13 @@
 
 
 # **Aktualizowanie**
+</ul>
 
 #### uBlock Origin / Nano Adblocker
+<ul>
 
 ![ublock-origin-ustawienia-wtyczki](https://user-images.githubusercontent.com/5884000/34643915-2ff4176a-f32d-11e7-82c2-9ef10ace70a9.jpg)
 
 ![aktualizacja-filtrow-w-ublock-origin](https://user-images.githubusercontent.com/5884000/34643910-23a24e00-f32d-11e7-9faf-f67d779c6814.gif)
+
+</ul>
