@@ -41,7 +41,7 @@
 
 # **Aktualizowanie**
 
-</ul>
+<ul>
 
 #### uBlock Origin / Nano Adblocker
 
