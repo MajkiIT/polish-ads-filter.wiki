@@ -52,3 +52,5 @@
 ![aktualizacja-filtrow-w-ublock-origin](https://user-images.githubusercontent.com/5884000/34643910-23a24e00-f32d-11e7-9faf-f67d779c6814.gif)
 
 </ul>
+
+</ul>
