@@ -1,0 +1,1 @@
+_Polish filters for Adblock, uBlock & AdGuard_
