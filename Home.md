@@ -2,7 +2,7 @@
 
 ---
 
-[Ogólna Koncepcja](https://github.com/MajkiIT/polish-ads-filter/wiki/Og%C3%B3lna-Koncepcja)
+[Oświadczenie](https://github.com/MajkiIT/polish-ads-filter/wiki/O%C5%9Bwiadczenie)
 
 ---
 
