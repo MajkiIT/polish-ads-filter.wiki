@@ -1,5 +1,6 @@
 ### Witaj na wiki **Oficjalnych polskich filtrów dla Adblocka, uBlocka i AdGuarda**
 
+---
 
 Podstawowe
 
