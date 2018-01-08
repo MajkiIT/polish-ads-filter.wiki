@@ -1,10 +1,5 @@
 ### Witaj na wiki **Oficjalnych polskich filtrów dla Adblocka, uBlocka i AdGuarda**
 
----
-
-[Oświadczenie](https://github.com/MajkiIT/polish-ads-filter/wiki/O%C5%9Bwiadczenie)
-
----
 
 Podstawowe
 
