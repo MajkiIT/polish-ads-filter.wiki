@@ -23,7 +23,7 @@ Zaawansowane
 
 * [Jak zainstalować Nano Defender na Firefoksie, Waterfoksie albo (Chr)Operze?](https://github.com/MajkiIT/polish-ads-filter/wiki/Jak-zainstalowa%C4%87-Nano-Defender-na-Firefoksie,-Waterfoksie-albo-(Chr)Operze%3F)
 
-* [Jak blokować reklamy w przeglądarce Yandex na Androidzie (uBlock i AAK Cont, uBlock i Nano Defender lub Adguard)?](https://github.com/MajkiIT/polish-ads-filter/wiki/Jak-blokowa%C4%87-reklamy-w-przegl%C4%85darce-Yandex-na-Androidzie-(uBlock-i-AAK-Cont,-uBlock-i-Nano-Defender-lub-Adguard)%3F)
+* [Jak blokować reklamy w przeglądarce Yandex na Androidzie (Nano Adblocker i Nano Defender, uBlock Origin i Nano Defender lub AdGuard Content Blocker)?](https://github.com/MajkiIT/polish-ads-filter/wiki/Jak-blokowa%C4%87-reklamy-w-przegl%C4%85darce-Yandex-na-Androidzie-(Nano-Adblocker-i-Nano-Defender,-uBlock-Origin-i-Nano-Defender-lub-AdGuard-Content-Blocker)%3F)
 
 </ul>
 
