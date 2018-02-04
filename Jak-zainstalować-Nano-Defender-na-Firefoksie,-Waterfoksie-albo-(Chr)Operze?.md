@@ -51,23 +51,10 @@
 
 <ul>
 
-1. Zainstaluj rozszerzenie [**Disable Add-on Compatibility Checks**](https://addons.mozilla.org/pl/firefox/addon/checkcompatibility/ "https://addons.mozilla.org/pl/firefox/addon/checkcompatibility/"), kliknij **Dodaj do Firefoksa**, a następnie **Dodaj**.
-
-2. Wpisz w pasek adresu `about:config`,
-   - następnie kliknij prawym przyciskiem myszy **Dodaj ustawienie typu -> Łańcuch (string)**, potem wpisz:
-      ```
-      general.useragent.override.addons.mozilla.org
-      ```
-
-   - kliknij **ok**, a następnie wpisz:  
-      ```
-      Mozilla/5.0 (Windows NT 10.0; rv:57.0) Gecko/20100101 Firefox/57.0
-      ```  
-      i kliknij **ok**.
-
-3. Zainstaluj [**Nano Defender**](https://addons.mozilla.org/pl/firefox/addon/real-nano-defender/ "https://addons.mozilla.org/pl/firefox/addon/real-nano-defender/"), kliknij **Dodaj do Firefoksa**,  a następnie **Dodaj**.
-
-4. Jeśli używasz [Nano Adblockera](https://addons.mozilla.org/pl/firefox/addon/real-nano-adblocker/ "https://addons.mozilla.org/pl/firefox/addon/real-nano-adblocker/") lista filtrów **Nano Defender Integration** powinna się automatycznie po chwili aktywować.
+1. Zainstaluj rozszerzenie [**Disable Add-on Compatibility Checks**](https://addons.mozilla.org/pl/firefox/addon/checkcompatibility2/"), kliknij **Dodaj do Firefoksa**, a następnie **Dodaj**.
+2. Wejdź na [AMO (Nano Defender - versions)](https://addons.mozilla.org/pl/firefox/addon/real-nano-defender/versions/) i kliknij **Pobierz mimo wszystko** przy najnowszej wersji.
+3. Przeciągnij pobrany plik.xpi na pasek adresu, a następnie kliknij **Dodaj**.
+4. Jeśli używasz [Nano Adblockera](https://addons.mozilla.org/pl/firefox/addon/real-nano-adblocker/ "https://addons.mozilla.org/pl/firefox/addon/real-nano-adblocker/"), to lista filtrów **Nano Defender Integration** powinna się automatycznie po chwili aktywować.
 
 5. Jeśli używasz uBlocka Origin wykonaj dodatkowe kroki:
 
