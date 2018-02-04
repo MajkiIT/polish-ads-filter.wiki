@@ -46,7 +46,6 @@ Do tego zestawu warto jeszcze doinstalować Nano Defender, który zajmie się sk
 11. Wejdź do panelu sterowania uBlocka, zaznacz **Jestem zaawansowanym użytkownikiem**, a następnie dotknij zębatkę, która się pojawiła.
 12. Zamień **unset** obok **userResourcesLocation** na  
    [`https://raw.githubusercontent.com/NanoAdblocker/NanoFilters/master/NanoFilters/NanoResources.txt`](https://raw.githubusercontent.com/NanoAdblocker/NanoFilters/master/NanoFilters/NanoResources.txt).
-wewnętrzna/Rozszerzenia/Nano_Defender) i wybierz manifest.json.
 13. Sprawdź, czy działa. Wejdź na [antiblock.org/?p=v3&demo](http://antiblock.org/?p=v3&demo "http://antiblock.org/?p=v3&demo"). Jeśli wyświetli się komunikat _„Please disable your ad blocker!"_, to znaczy, że być może zrobiłeś coś nie tak, jak trzeba, a jeśli nie, to gotowe!
 
 **_UWAGA!!! Aktualizacje Nano Defendera niestety trzeba wykonywać ręcznie, ponieważ sam się nie zaktualizuje, a więc za każdym razem trzeba go pobierać i nadpisywać pliki._**
