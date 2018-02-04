@@ -13,7 +13,7 @@
 
 1. Zainstaluj [**Nano Defender**](https://addons.mozilla.org/pl/firefox/addon/real-nano-defender/ "https://addons.mozilla.org/pl/firefox/addon/real-nano-defender/") i uruchom ponownie Firefoksa.
 
-2. Jeśli używasz [Nano Adblockera](https://addons.mozilla.org/pl/firefox/addon/real-nano-adblocker/ "https://addons.mozilla.org/pl/firefox/addon/real-nano-adblocker/") lista filtrów **Nano Defender Integration** powinna się automatycznie po chwili aktywować.
+2. Jeśli używasz [Nano Adblockera](https://addons.mozilla.org/pl/firefox/addon/real-nano-adblocker/ "https://addons.mozilla.org/pl/firefox/addon/real-nano-adblocker/"), to lista filtrów **Nano Defender Integration** powinna się automatycznie po chwili aktywować.
 
 3. Jeśli używasz uBlocka Origin wykonaj dodatkowe kroki:
 
@@ -115,7 +115,7 @@
 
 3. Wejdź na `opera://extensions`, a następnie kliknij zainstaluj przy **Nano Defender**, potwierdź jeszcze raz naciskając zainstaluj.
 
-4. Jeśli używasz [Nano Adblockera](https://chrome.google.com/webstore/detail/nano-adblocker/gabbbocakeomblphkmmnoamkioajlkfo "https://chrome.google.com/webstore/detail/nano-adblocker/gabbbocakeomblphkmmnoamkioajlkfo") lista **Nano Defender Integration** powinna się automatycznie po chwili aktywować - opcjonalnie sprawdź  i aktywuj.
+4. Jeśli używasz [Nano Adblockera](https://chrome.google.com/webstore/detail/nano-adblocker/gabbbocakeomblphkmmnoamkioajlkfo "https://chrome.google.com/webstore/detail/nano-adblocker/gabbbocakeomblphkmmnoamkioajlkfo"), to lista **Nano Defender Integration** powinna się automatycznie po chwili aktywować - opcjonalnie sprawdź  i aktywuj.
 
 5. Jeśli używasz uBlocka Origin wykonaj dodatkowe kroki:
 
