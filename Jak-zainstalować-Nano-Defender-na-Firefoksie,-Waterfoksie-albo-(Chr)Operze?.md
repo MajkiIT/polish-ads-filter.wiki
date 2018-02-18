@@ -51,7 +51,7 @@
 
 <ul>
 
-1. Zainstaluj rozszerzenie [**Disable Add-on Compatibility Checks**](https://addons.mozilla.org/pl/firefox/addon/checkcompatibility2/"), kliknij **Dodaj do Firefoksa**, a następnie **Dodaj**.
+1. Zainstaluj rozszerzenie [**Disable Add-on Compatibility Checks**](https://addons.mozilla.org/pl/firefox/addon/checkcompatibility2/), kliknij **Dodaj do Firefoksa**, a następnie **Dodaj**.
 2. Wejdź na [AMO (Nano Defender - versions)](https://addons.mozilla.org/pl/firefox/addon/real-nano-defender/versions/) i kliknij **Pobierz mimo wszystko** przy najnowszej wersji.
 3. Przeciągnij pobrany plik.xpi na pasek adresu, a następnie kliknij **Dodaj**.
 4. Jeśli używasz [Nano Adblockera](https://addons.mozilla.org/pl/firefox/addon/real-nano-adblocker/ "https://addons.mozilla.org/pl/firefox/addon/real-nano-adblocker/"), to lista filtrów **Nano Defender Integration** powinna się automatycznie po chwili aktywować.
