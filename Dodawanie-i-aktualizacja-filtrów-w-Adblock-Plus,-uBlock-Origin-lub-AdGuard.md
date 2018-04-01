@@ -19,7 +19,7 @@
    https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/polish-adblock-filters/adblock.txt
    ```
 
-   [![Adblock Plus](https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/images/563629da0110b_Beztytuu.jpg.b1a682e45ed27b33a1b85093ce1d7ef1.jpg "Dodawanie filtrów na przykładzie przeglądarki Maxthon w dodatku Adblock Plus")](https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/images/563629da0110b_Beztytuu.jpg.b1a682e45ed27b33a1b85093ce1d7ef1.jpg)
+   [![Adblock Plus](https://user-images.githubusercontent.com/5884000/38175733-6515e8dc-35e1-11e8-9945-06413f716eb7.jpg "Dodawanie filtrów na przykładzie przeglądarki Maxthon w dodatku Adblock Plus")](https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/images/563629da0110b_Beztytuu.jpg.b1a682e45ed27b33a1b85093ce1d7ef1.jpg)
 
 
 #### uBlock Origin / Nano Adblocker
