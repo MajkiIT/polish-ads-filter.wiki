@@ -11,7 +11,7 @@
 
 ## **I. FIREFOX QUANTUM (57+)**
 
-1. Zainstaluj [**Nano Defender**](https://addons.mozilla.org/pl/firefox/addon/real-nano-defender/ "https://addons.mozilla.org/pl/firefox/addon/real-nano-defender/") i uruchom ponownie Firefoksa.
+1. Zainstaluj [**Nano Defender**](https://github.com/krystian3w/NanoDefenderFirefox/ "https://github.com/krystian3w/NanoDefenderFirefox/") i uruchom ponownie Firefoksa.
 
 2. Jeśli używasz [Nano Adblockera](https://addons.mozilla.org/pl/firefox/addon/real-nano-adblocker/ "https://addons.mozilla.org/pl/firefox/addon/real-nano-adblocker/"), to lista filtrów **Nano Defender Integration** powinna się automatycznie po chwili aktywować.
 
