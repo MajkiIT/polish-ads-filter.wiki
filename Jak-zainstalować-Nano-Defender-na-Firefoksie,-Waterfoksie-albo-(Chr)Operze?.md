@@ -19,7 +19,7 @@
    - Włącz listę filtrów **Adblock Warning Removal List** w zakładce **Zewnętrzne filtry**
 
    - Subskrybuj listę filtrów **Nano Defender Integration**:
-      [` https://gitcdn.xyz/repo/NanoAdblocker/NanoFilters/master/NanoMirror/NanoDefender.txt`](https://subscribe.adblockplus.org/?location= https://gitcdn.xyz/repo/NanoAdblocker/NanoFilters/master/NanoMirror/NanoDefender.txt&title=Nano%20Defender%20Integration)
+      [` https://gitcdn.xyz/repo/NanoAdblocker/NanoFilters/master/NanoMirror/NanoDefender.txt`](https://subscribe.adblockplus.org/?location=https://gitcdn.xyz/repo/NanoAdblocker/NanoFilters/master/NanoMirror/NanoDefender.txt&title=Nano%20Defender%20Integration)
 
     - Wejdź do panelu sterowania uBlocka, zaznacz **Jestem zaawansowanym użytkownikiem** w karcie **Ustawienia**. Następnie kliknij na zębatkę, która się pojawiła obok tej opcji i zmień wartość `unset` dla wpisu `userResourcesLocation` na: `https://gitcdn.xyz/repo/NanoAdblocker/NanoFilters/master/NanoFilters/NanoResources.txt`
 
