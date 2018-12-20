@@ -1,1 +1,1 @@
-_Polish filters for Adblock, uBlock & AdGuard_
+_Official Polish Filters for AdBlock, uBlock Origin & AdGuard_
