@@ -6,9 +6,9 @@ Na szczęście da się temu zapobiec, wystarczy tylko zainstalować magiczne roz
 
 |Przeglądarka | Link do rozszerzenia |
 | ----------- | ------- |
-| ![Firefox]Firefox/![Waterfox]Waterfox | [**addons.mozilla.org**/pl/firefox/addon/google-search-link-fix/](https://addons.mozilla.org/pl/firefox/addon/google-search-link-fix/ "https://addons.mozilla.org/pl/firefox/addon/google-search-link-fix/") |
+| ![Firefox]Firefox/![Waterfox]Waterfox | [**addons.mozilla.org**/pl/firefox/addon/google-search-link-fix](https://addons.mozilla.org/pl/firefox/addon/google-search-link-fix "https://addons.mozilla.org/pl/firefox/addon/google-search-link-fix") |
 | ![Chrome]Chrome/![Chromium]Chromium/![Vivaldi]Vivaldi | [**chrome.google.com/webstore**/detail/google-search-link-fix/cekfddagaicikmgoheekchngpadahmlf](https://chrome.google.com/webstore/detail/google-search-link-fix/cekfddagaicikmgoheekchngpadahmlf "https://chrome.google.com/webstore/detail/google-search-link-fix/cekfddagaicikmgoheekchngpadahmlf") |
-| ![Opera][](Chr)Opera | [**addons.opera.com**/pl/extensions/details/google-search-link-fix/](https://addons.opera.com/pl/extensions/details/google-search-link-fix "https://addons.opera.com/pl/extensions/details/google-search-link-fix") |
+| ![Opera][](Chr)Opera | [**addons.opera.com**/pl/extensions/details/google-search-link-fix](https://addons.opera.com/pl/extensions/details/google-search-link-fix "https://addons.opera.com/pl/extensions/details/google-search-link-fix") |
 
 ![Przed/po](http://i.imgur.com/wL13ARK.jpg "Przed/po")
 
