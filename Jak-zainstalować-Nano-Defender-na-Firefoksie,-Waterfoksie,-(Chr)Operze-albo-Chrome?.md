@@ -37,10 +37,15 @@
 ## **II. ![Waterfox][Waterfox]WATERFOX**
 
 <ul>
+
 1. Zainstaluj najnowszy plik xpi [**Classic Add-ons Archive**](https://github.com/JustOff/ca-archive/releases), kliknij **Dodaj do Firefoksa**, a następnie **Dodaj**.
-2. Kliknij na ikonę Classic Addons Archive, a potem wklej do paska adresu [caa:addon/checkcompatibility2](caa:addon/checkcompatibility2) i kliknij **Install now**, a następnie **Dodaj**.
+
+2. Kliknij na ikonę Classic Addons Archive, a potem wklej do paska adresu [caa:addon/checkcompatibility2](caa:addon/checkcompatibility2), kliknij **Install now**, a następnie **Dodaj**.
+
 3. Zainstaluj [**Nano Defender**](https://github.com/LiCybora/NanoDefenderFirefox/releases/ "https://github.com/LiCybora/NanoDefenderFirefox/releases/") (kliknij na plik xpi, zezwól, a następnie dodaj).
+
 4. Jeśli używasz [Nano Adblockera](https://github.com/LiCybora/NanoCoreFirefox/releases/ "https://github.com/LiCybora/NanoCoreFirefox/releases/"), to lista filtrów **Nano Defender Integration** powinna się automatycznie po chwili aktywować.
+
 5. Jeśli używasz uBlocka Origin wykonaj dodatkowe kroki:
 
    - Włącz listę filtrów **Adblock Warning Removal List** w zakładce **Zewnętrzne filtry**
