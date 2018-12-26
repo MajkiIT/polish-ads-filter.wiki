@@ -6,8 +6,15 @@ Na szczęście da się temu zapobiec, wystarczy tylko zainstalować magiczne roz
 
 |Przeglądarka | Link do rozszerzenia |
 | ----------- | ------- |
-| Firefox | [**addons.mozilla.org**/pl/firefox/addon/google-search-link-fix/](https://addons.mozilla.org/pl/firefox/addon/google-search-link-fix/ "https://addons.mozilla.org/pl/firefox/addon/google-search-link-fix/") |
-| Chrome/Chromium/Vivaldi | [**chrome.google.com/webstore**/detail/google-search-link-fix/cekfddagaicikmgoheekchngpadahmlf](https://chrome.google.com/webstore/detail/google-search-link-fix/cekfddagaicikmgoheekchngpadahmlf "https://chrome.google.com/webstore/detail/google-search-link-fix/cekfddagaicikmgoheekchngpadahmlf") |
-| (Chr)Opera | [**addons.opera.com**/pl/extensions/details/google-search-link-fix/?display=en](https://addons.opera.com/pl/extensions/details/google-search-link-fix/?display=en "https://addons.opera.com/pl/extensions/details/google-search-link-fix/?display=en") |
+| ![Firefox]Firefox/![Waterfox]Waterfox | [**addons.mozilla.org**/pl/firefox/addon/google-search-link-fix/](https://addons.mozilla.org/pl/firefox/addon/google-search-link-fix/ "https://addons.mozilla.org/pl/firefox/addon/google-search-link-fix/") |
+| ![Chrome]Chrome/![Chromium]Chromium/![Vivaldi]Vivaldi | [**chrome.google.com/webstore**/detail/google-search-link-fix/cekfddagaicikmgoheekchngpadahmlf](https://chrome.google.com/webstore/detail/google-search-link-fix/cekfddagaicikmgoheekchngpadahmlf "https://chrome.google.com/webstore/detail/google-search-link-fix/cekfddagaicikmgoheekchngpadahmlf") |
+| ![Opera][](Chr)Opera | [**addons.opera.com**/pl/extensions/details/google-search-link-fix/](https://addons.opera.com/pl/extensions/details/google-search-link-fix "https://addons.opera.com/pl/extensions/details/google-search-link-fix") |
 
 ![Przed/po](http://i.imgur.com/wL13ARK.jpg "Przed/po")
+
+[Firefox]: https://cdnjs.cloudflare.com/ajax/libs/browser-logos/46.1.0/firefox/firefox_24x24.png "Mozilla Firefox"
+[Waterfox]: https://cdnjs.cloudflare.com/ajax/libs/browser-logos/46.1.0/waterfox/waterfox_24x24.png "Waterfox"
+[Chrome]: https://cdnjs.cloudflare.com/ajax/libs/browser-logos/46.1.0/chrome/chrome_24x24.png "Google Chrome"
+[Chromium]: https://cdnjs.cloudflare.com/ajax/libs/browser-logos/46.1.0/chromium/chromium_24x24.png "Chromium"
+[Vivaldi]: https://cdnjs.cloudflare.com/ajax/libs/browser-logos/46.1.0/vivaldi/vivaldi_24x24.png "Vivaldi"
+[Opera]: https://cdnjs.cloudflare.com/ajax/libs/browser-logos/46.1.0/opera/opera_24x24.png "Opera"
