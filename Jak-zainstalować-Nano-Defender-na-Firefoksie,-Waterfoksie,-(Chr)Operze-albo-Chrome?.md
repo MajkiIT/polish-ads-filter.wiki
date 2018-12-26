@@ -40,7 +40,7 @@
 
 1. Zainstaluj najnowszy plik xpi [**Classic Add-ons Archive**](https://github.com/JustOff/ca-archive/releases), kliknij **Dodaj do Firefoksa**, a następnie **Dodaj**.
 
-2. Kliknij na ikonę Classic Addons Archive, a potem wklej do paska adresu [caa:addon/checkcompatibility2](caa:addon/checkcompatibility2), kliknij **Install now**, a następnie **Dodaj**.
+2. Kliknij na ikonę Classic Addons Archive, a potem wklej do paska adresu `caa:addon/checkcompatibility2`, kliknij **Install now**, a następnie **Dodaj**.
 
 3. Zainstaluj [**Nano Defender**](https://github.com/LiCybora/NanoDefenderFirefox/releases/ "https://github.com/LiCybora/NanoDefenderFirefox/releases/") (kliknij na plik xpi, zezwól, a następnie dodaj).
 
