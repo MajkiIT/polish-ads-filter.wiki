@@ -37,12 +37,11 @@
 ## **II. ![Waterfox][Waterfox]WATERFOX**
 
 <ul>
-
-1. Zainstaluj [**Disable Add-on Compatibility Checks**](https://addons.mozilla.org/pl/firefox/addon/checkcompatibility2/), kliknij **Dodaj do Firefoksa**, a następnie **Dodaj**.
-2. Zainstaluj [**Nano Defender**](https://github.com/LiCybora/NanoDefenderFirefox/releases/ "https://github.com/LiCybora/NanoDefenderFirefox/releases/") (kliknij na plik xpi, zezwól, a następnie dodaj).
-3. Jeśli używasz [Nano Adblockera](https://github.com/LiCybora/NanoCoreFirefox/releases/ "https://github.com/LiCybora/NanoCoreFirefox/releases/"), to lista filtrów **Nano Defender Integration** powinna się automatycznie po chwili aktywować.
-
-4. Jeśli używasz uBlocka Origin wykonaj dodatkowe kroki:
+1. Zainstaluj najnowszy plik xpi [**Classic Add-ons Archive**](https://github.com/JustOff/ca-archive/releases), kliknij **Dodaj do Firefoksa**, a następnie **Dodaj**.
+2. Kliknij na ikonę Classic Addons Archive, a potem wklej do paska adresu [caa:addon/checkcompatibility2](caa:addon/checkcompatibility2) i kliknij **Install now**, a następnie **Dodaj**.
+3. Zainstaluj [**Nano Defender**](https://github.com/LiCybora/NanoDefenderFirefox/releases/ "https://github.com/LiCybora/NanoDefenderFirefox/releases/") (kliknij na plik xpi, zezwól, a następnie dodaj).
+4. Jeśli używasz [Nano Adblockera](https://github.com/LiCybora/NanoCoreFirefox/releases/ "https://github.com/LiCybora/NanoCoreFirefox/releases/"), to lista filtrów **Nano Defender Integration** powinna się automatycznie po chwili aktywować.
+5. Jeśli używasz uBlocka Origin wykonaj dodatkowe kroki:
 
    - Włącz listę filtrów **Adblock Warning Removal List** w zakładce **Zewnętrzne filtry**
 
@@ -60,7 +59,7 @@
    - Dodaj listę filtrów **Nano filters - Whitelist**
       [https://raw.githubusercontent.com/NanoAdblocker/NanoFilters/master/NanoFilters/NanoWhitelist.txt](https://subscribe.adblockplus.org/?location=https://gitcdn.xyz/repo/NanoAdblocker/NanoFilters/master/NanoFilters/NanoWhitelist.txt&title=Nano%20filters%20-%20Whitelist)
 
-5. Ciesz się z działającego **Nano Defendera**!
+6. Ciesz się z działającego **Nano Defendera**!
 
 <ul>
 
