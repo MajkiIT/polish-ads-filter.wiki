@@ -6,6 +6,7 @@
 
 [certyficate.it/adblock](https://www.certyficate.it/adblock/ "https://www.certyficate.it/adblock/")
  | [filterlists.com](https://filterlists.com/ "https://filterlists.com/")
+ | [polishannoyancefilters.netlify.com/otherfiltersforadblockers](https://polishannoyancefilters.netlify.com/otherfiltersforadblockers/ "https://polishannoyancefilters.netlify.com/otherfiltersforadblockers/")
 
 </ul>
 
